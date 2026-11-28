@@ -1,24 +1,22 @@
 {
-  "refreshed_at": "2026-11-27T19:43:31+00:00",
+  "refreshed_at": "2026-11-28T18:25:40+00:00",
   "pipeline_completed": true,
   "enrichment_completed": true,
   "collection_usable": true,
-  "source_records": 660,
+  "source_records": 657,
   "warnings": [
     "SongkickPublic: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/86726-us-mills-river",
     "SongkickOrange: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/289-orange-peel/calendar",
     "SongkickGrey: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/39035-grey-eagle/calendar",
     "SongkickAMH: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/107138-asheville-music-hall/calendar",
     "SongkickEulogy: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/4519500-eulogy/calendar",
-    "Sierra official API unavailable: Expecting value: line 1 column 1 (char 0)",
     "Sierra admission labels unavailable; existing prices retained.",
-    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" data-cya11y-org-font-size=\"16\" title=\"David Wilcox Annual Thanksgiving Homecoming Concert\" href=\"https://www.thegreyeagle.com/event/david-wilcox-annual-thanksgiving-homecoming-concert-5/grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
+    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" data-cya11y-org-font-size=\"16\" title=\"Les Amis w/ The Screamin\u2019 Stevens\" href=\"https://www.thegreyeagle.com/event/les-amis-w-the-screamin-stevens/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
     "Third Room ticket links unavailable; saved destinations retained.",
-    "Spotify concert feed not enabled: separate CheckLeaked provider key missing.",
-    "sierra-nevada: No complete calendar snapshot; cached listings retained"
+    "Spotify concert feed not enabled: separate CheckLeaked provider key missing."
   ],
   "duplicates_consolidated": [],
-  "run_id": "dd8bafc7-a5ff-4183-b01a-2b596f0a2801",
+  "run_id": "d46da96e-9b49-40ef-a7a7-e8aba3538a46",
   "show_validation_issues": [
     {
       "show_id": 28265,
@@ -61,24 +59,24 @@
       ]
     }
   ],
-  "new_shows_for_enrichment": 3,
+  "new_shows_for_enrichment": 0,
   "venue_icon_requests": 0,
   "matching_attempted": 25,
   "matching_matched": 0,
   "matching_ambiguous": 25,
   "matching_blocked": 0,
   "matching_pending": 0,
-  "source_candidates_found": 2,
+  "source_candidates_found": 0,
   "page_requests": 40,
   "attempted": 40,
-  "metrics_saved": 39,
+  "metrics_saved": 40,
   "history_requests": 0,
   "history_queued": 0,
   "history_provider_status": "not_checked",
   "history_stop_reason": null,
   "price_page_requests": 12,
   "price_pages_checked": 8,
-  "price_pages_priced": 0,
+  "price_pages_priced": 2,
   "price_providers_blocked": [
     "etix.com"
   ],
@@ -93,15 +91,15 @@
   "brightdata_requests": 6,
   "brightdata_prices_saved": 0,
   "brightdata_failed": 6,
-  "rendered_price_pages": 5,
+  "rendered_price_pages": 4,
   "rendered_prices_saved": 0,
   "metadata_outcomes": {
-    "complete": 2150,
-    "unavailable": 239,
-    "unresolved": 78,
-    "waiting_for_identity": 231,
+    "complete": 2111,
+    "unavailable": 229,
+    "unresolved": 76,
+    "waiting_for_identity": 222,
     "blocked": 11,
     "pending": 1
   },
-  "operations_alert": "sent_to_owner"
+  "operations_alert": "unchanged_or_throttled"
 }
