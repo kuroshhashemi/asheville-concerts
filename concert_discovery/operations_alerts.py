@@ -60,7 +60,7 @@ def notify(kind,detail,db_path=DATABASE_PATH,now=None):
   old=c.execute('SELECT * FROM operations_alerts WHERE kind=?',(kind,)).fetchone()
   if old and (old['signature']==signature or now-datetime.fromisoformat(old['sent_at'])<timedelta(hours=24)):return {'operations_alert':'unchanged_or_throttled'}
  msg=EmailMessage();msg['From']=sender;msg['To']=sender
- msg['Subject']='Asheville Soundcheck: '+('sign-in needs attention' if kind.startswith('login-') else 'weekly email held' if kind=='digest-held' else 'shows withheld from weekly email' if kind.startswith('digest-withheld:') else 'collection needs attention')
+ msg['Subject']='Asheville Soundcheck: '+('weekly email held' if kind=='digest-held' else 'shows withheld from weekly email' if kind.startswith('digest-withheld:') else 'collection needs attention')
  msg.set_content(detail+'\n\nOwner-only diagnostic: https://asheville-soundcheck-preview.vercel.app/')
  try:
   with smtplib.SMTP_SSL('smtp.gmail.com',465,context=ssl.create_default_context(),timeout=20) as smtp:
@@ -81,7 +81,26 @@ def check(db_path=DATABASE_PATH,now=None):
   age=now-datetime.fromisoformat(since) if since else timedelta(0)
   if (r['status']=='blocked' and r['consecutive_failures']>=2 and age>=timedelta(hours=24)) or (r['status'] in ('pending','queued') and age>=timedelta(hours=48)):
    problems.append(dict(r))
- if not problems:return {'operations_alert':'no_persistent_failures'}
+ login_issues=[]
+ if os.environ.get('SUPABASE_URL') and os.environ.get('SUPABASE_SECRET_KEY'):
+  from concert_discovery.login_health import LoginStore, concerns
+  store=LoginStore(os.environ['SUPABASE_URL'],os.environ['SUPABASE_SECRET_KEY'])
+  try:
+   for kind,message in concerns(store.recent(hours=48),now):
+    last=store.last_alert(kind)
+    if not last or now-datetime.fromisoformat(last.replace('Z','+00:00'))>=timedelta(hours=24):
+     login_issues.append((kind,message))
+  except Exception:
+   # The independent monitor reports login storage failures.
+   login_issues=[]
+ if not problems and not login_issues:return {'operations_alert':'no_persistent_failures'}
  problems.sort(key=lambda r:(r['entity_type'],r['entity_key'],r['field']))
- detail=readable_report(problems,db_path,now)
- return notify('metadata-failures',detail,db_path,now)
+ sections=[]
+ if login_issues:sections.append('Sign-in health\n'+'\n'.join(message for _,message in login_issues))
+ if problems:sections.append(readable_report(problems,db_path,now))
+ result=notify('metadata-failures','\n\n'.join(sections),db_path,now)
+ if result.get('operations_alert')=='sent_to_owner':
+  for kind,_ in login_issues:
+   try:store.mark_alert(kind)
+   except Exception:pass
+ return result

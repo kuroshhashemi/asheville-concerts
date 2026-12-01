@@ -68,7 +68,11 @@ def synchronize(db_path=DATABASE_PATH):
     put('artist',aid,'growth',hs,h.get('checked_at'),retry,'Six-month comparison available' if hs=='complete' else 'No usable six-month comparison in saved history' if hs=='unavailable' else h.get('status',queue_detail))
    put('artist',aid,'genre','complete' if a.get('genre') else 'unavailable',detail='Structured JamBase genre' if a.get('genre') else 'Chosen genre source supplied no genre; other sources intentionally unused')
   for s in shows:
-   key=s['dedupe_key'];p=for_show(s,prices);url=s.get('ticket_url') or s.get('official_event_url');g=gaps.get(url,{})
+   key=s['dedupe_key']
+   if s.get('title','').strip().casefold().rstrip('.!') in {'closed for a private event','closed for private event'}:
+    put('show',key,'tickets','not_applicable',detail='Venue closed for a private event')
+    continue
+   p=for_show(s,prices);url=s.get('ticket_url') or s.get('official_event_url');g=gaps.get(url,{})
    from concert_discovery.ticketmaster_prices import event_id
    urls=[url]+[r['source_url'] for r in s.get('sources',[])];ids={url_key(u) for u in urls if u}|{event_id(u) for u in urls if event_id(u)}
    checks=[r for k in ids for r in ticket_checks.get(k,[])];latest=max(checks,key=lambda r:r.get('checked_at',''),default={})
