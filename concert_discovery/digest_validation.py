@@ -3,7 +3,7 @@ from datetime import datetime
 from itertools import combinations
 from concert_discovery.reconciliation import duplicate, is_official
 
-def conflicts(selected, catalog, verified_pages=None):
+def conflicts(selected, catalog, verified_pages=None,venue_dates=None):
     selected_ids={s['show_id'] for s in selected}
     issues=[]
     for a,b in combinations(catalog,2):
@@ -12,6 +12,11 @@ def conflicts(selected, catalog, verified_pages=None):
         names=lambda s:{h.get('spotify_artist_id') or h.get('artist_id') or h['display_name'].casefold() for h in s.get('headliners',[])}
         na,nb=names(a),names(b)
         if not na or na!=nb:continue
+        official_dates=venue_dates or set()
+        a_date,b_date=a['performance_start'][:10],b['performance_start'][:10]
+        if (a_date!=b_date and (a['show_id'],a_date) in official_dates
+                and (b['show_id'],b_date) in official_dates):
+            continue
         pages=verified_pages or {}
         # Independently matched official event pages substantiate separate dates.
         if (a['performance_start'][:10]!=b['performance_start'][:10]

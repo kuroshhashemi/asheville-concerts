@@ -1,4 +1,5 @@
 import unittest,tempfile
+from datetime import date,timedelta
 from pathlib import Path
 from concert_discovery.ticket_destinations import identity,collect,resolve,event_page
 from concert_discovery.storage import initialize,connect
@@ -8,17 +9,20 @@ class DestinationTests(unittest.TestCase):
   from concert_discovery.prices import url_key
   with tempfile.TemporaryDirectory() as d:
    db=Path(d)/'catalog.sqlite3';initialize(db)
+   first=date.today()+timedelta(days=10)
+   second=first+timedelta(days=1)
    with connect(db) as c:
     vid=c.execute("SELECT venue_id FROM venues WHERE name='Third Room'").fetchone()[0]
-    for day in ('2026-10-31','2026-11-01'):
+    for day in (first.isoformat(),second.isoformat()):
      c.execute('INSERT INTO shows(dedupe_key,venue_calendar_url,venue_id,title,performance_start,ticket_url,date_status,last_seen_at) VALUES(?,?,?,?,?,?,?,?)',(day,'https://thirdroom.art/',vid,'Example Band at Third Room',day,'https://thirdroom.art/','scheduled',day))
    dest='https://wl.eventim.us/event/example/123456'
-   html='<div class="seetickets-list-event-container"><p class="headliners">Example Band</p><p class="date">Sat Oct 31</p><span class="price">$20-$25</span><a href="'+dest+'">Tickets</a></div>'
+   html='<div class="seetickets-list-event-container"><p class="headliners">Example Band</p><p class="date">' + f'{first:%a %b} {first.day}' + '</p><span class="price">$20-$25</span><a href="'+dest+'">Tickets</a></div>'
    with patch('concert_discovery.prices.load',return_value={url_key(dest):{'min':30,'max':30}}),patch('concert_discovery.prices.save') as saved:
     collect(html,'https://thirdroom.art/',db);saved.assert_not_called()
    with connect(db) as c:
     rows=c.execute('SELECT ticket_url FROM shows ORDER BY performance_start').fetchall()
     self.assertEqual(rows[0][0],dest);self.assertEqual(rows[1][0],'https://thirdroom.art/')
+    self.assertEqual([r[0] for r in c.execute('SELECT performance_date FROM venue_date_confirmations')],[first.isoformat()])
  def test_brevard_ticket_link_ignores_global_buy_navigation(self):
   from unittest.mock import patch
   markup='<a href="https://www.brevardmusic.org/events/">Buy Tickets</a><a href="https://secured.brevardmusic.org/1947/1954">Purchase Tickets</a>'

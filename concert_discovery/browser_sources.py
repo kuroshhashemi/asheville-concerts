@@ -56,10 +56,10 @@ def fetch_browser_calendars(days=None,snapshots=None):
                 if snapshots is not None and days is None:snapshots.extend(make_snapshots(official,url,pages))
             except Exception as error:errors.append(source+' browser calendar unavailable: '+str(error))
         try:
-            page.goto('https://thirdroom.art/',wait_until='domcontentloaded',timeout=30000)
+            page.goto('https://thirdroom.art/calendar/',wait_until='domcontentloaded',timeout=30000)
             page.locator('.seetickets-list-event-container').first.wait_for(timeout=20000)
             from concert_discovery.ticket_destinations import collect
-            collect(page.content(),'https://thirdroom.art/')
+            collect(page.content(),'https://thirdroom.art/calendar/')
         except Exception:errors.append('Third Room ticket links unavailable; saved destinations retained.')
         try:
             page.goto('https://185kingst.com/events/',wait_until='domcontentloaded',timeout=30000)

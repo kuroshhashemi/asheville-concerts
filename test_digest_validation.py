@@ -15,3 +15,10 @@ class ConflictTests(unittest.TestCase):
  def test_distinct_verified_official_event_pages_allow_two_dates(self):
   a=self.row(1,'2027-02-04 23:30:00');b=self.row(2,'2027-02-05 23:30:00')
   self.assertEqual(conflicts([a],[a,b],{1:'https://venue.org/event/one',2:'https://venue.org/event/two'}),[])
+
+ def test_both_calendar_dates_can_share_ticket_url(self):
+  a=self.row(1,'2027-02-08 23:30:00');b=self.row(2,'2027-02-09 23:30:00')
+  a['ticket_url']=b['ticket_url']='https://tickets.example/events/night-pass'
+  confirmations={(1,'2027-02-08'),(2,'2027-02-09')}
+  self.assertEqual(conflicts([a,b],[a,b],venue_dates=confirmations),[])
+  self.assertTrue(conflicts([a,b],[a,b],venue_dates={(1,'2027-02-08')}))

@@ -70,11 +70,15 @@ def collect(markup,source_url,db_path=DATABASE_PATH):
 def venue_cards(tree,source_url,db_path):
     """Repair generic venue links using a unique official bill and calendar date."""
     if (urlsplit(source_url).hostname or '').removeprefix('www.')!='thirdroom.art':return
-    from datetime import datetime
     from concert_discovery.event_sources import normalize
     from concert_discovery.prices import load,url_key,save
+    from datetime import date, timedelta
+    today=date.today()
     prices=load()
     with connect(db_path) as c:
+        c.execute('''CREATE TABLE IF NOT EXISTS venue_date_confirmations(
+            show_id INTEGER PRIMARY KEY, performance_date TEXT NOT NULL,
+            source_url TEXT NOT NULL, checked_at TEXT NOT NULL)''')
         shows=c.execute("SELECT show_id,title,performance_start,ticket_url FROM shows WHERE venue_id IN (SELECT venue_id FROM venues WHERE name='Third Room')").fetchall()
         for card in tree.root.walk():
             if not card.has('seetickets-list-event-container'):continue
@@ -83,11 +87,24 @@ def venue_cards(tree,source_url,db_path):
             day=next((n.text() for n in nodes if n.has('date')),None)
             dest=next((n.attrs.get('href') for n in nodes if n.tag=='a' and identity(n.attrs.get('href',''))),None)
             if not head or not day or not dest:continue
-            try:md=datetime.strptime(day.strip(),'%a %b %d').strftime('%m-%d')
-            except ValueError:continue
-            candidates=[s for s in shows if s['performance_start'][5:10]==md and len(normalize(head))>=4 and normalize(s['title']).startswith(normalize(head))]
+            # The card omits its year. Only match a unique upcoming date
+            # within the next year, including the displayed weekday.
+            day=' '.join(day.split())
+            provider_id=identity(dest)
+            candidates=[]
+            for show in shows:
+                try:performance_date=date.fromisoformat(show['performance_start'][:10])
+                except ValueError:continue
+                if not today<=performance_date<today+timedelta(days=365):continue
+                display=f"{performance_date:%a %b} {performance_date.day}"
+                if display!=day:continue
+                bill_matches=len(normalize(head))>=4 and normalize(show['title']).startswith(normalize(head))
+                if identity(show['ticket_url'])==provider_id or bill_matches:
+                    candidates.append(show)
             if len(candidates)!=1:continue
             show=candidates[0];dest=resolve(c,dest)
+            c.execute('INSERT OR REPLACE INTO venue_date_confirmations VALUES(?,?,?,?)',
+                      (show['show_id'],show['performance_start'][:10],source_url,utc_now()))
             old=urlsplit(show['ticket_url'] or '')
             if (old.hostname or '').removeprefix('www.')=='thirdroom.art' and old.path.rstrip('/') in ('','/calendar'):
                 verified_show_link(c,show['show_id'],dest,source_url)
