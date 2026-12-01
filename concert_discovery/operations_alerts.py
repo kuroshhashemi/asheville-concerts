@@ -61,7 +61,7 @@ def notify(kind,detail,db_path=DATABASE_PATH,now=None):
   if old and (old['signature']==signature or now-datetime.fromisoformat(old['sent_at'])<timedelta(hours=24)):return {'operations_alert':'unchanged_or_throttled'}
  msg=EmailMessage();msg['From']=sender;msg['To']=sender
  msg['Subject']='Asheville Soundcheck: '+('sign-in needs attention' if kind.startswith('login-') else 'weekly email held' if kind=='digest-held' else 'shows withheld from weekly email' if kind.startswith('digest-withheld:') else 'collection needs attention')
- msg.set_content(detail+'\n\nOwner-only diagnostic: https://asheville-soundcheck.streamlit.app/')
+ msg.set_content(detail+'\n\nOwner-only diagnostic: https://asheville-soundcheck-preview.vercel.app/')
  try:
   with smtplib.SMTP_SSL('smtp.gmail.com',465,context=ssl.create_default_context(),timeout=20) as smtp:
    smtp.login(sender,password.replace(" ",""));smtp.send_message(msg)

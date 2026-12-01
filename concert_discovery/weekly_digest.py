@@ -22,7 +22,7 @@ from concert_discovery.email_store import EmailStore
 from concert_discovery.email_images import play_button, revival_icon, inline_images
 
 EMAIL_ASSETS = 'https://raw.githubusercontent.com/kuroshhashemi/asheville-concerts/main/concert_discovery/assets/email-icons/'
-APP_URL = 'https://asheville-soundcheck.streamlit.app/'
+APP_URL = 'https://asheville-soundcheck-preview.vercel.app/'
 ZONE = ZoneInfo('America/New_York')
 FIRST_SEND = date(2026, 10, 19)
 SUBJECT = 'Asheville Soundcheck - New Announced Shows'
