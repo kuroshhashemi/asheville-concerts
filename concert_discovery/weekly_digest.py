@@ -255,11 +255,35 @@ def run(store, sender, password, current=None, db_path=DATABASE_PATH):
             finish('sent',mid); result['sent'] += 1
     if withheld_report:
         from concert_discovery.operations_alerts import notify
-        lines=['These rows were withheld; valid rows remain eligible for delivery. Withheld rows will be reconsidered on later runs.','']
-        for row in sorted(withheld_report.values(),key=lambda r:(r['date'],r['title'])):
-            lines.append(row['date']+' | '+row['title']+' | '+row['venue']+'\nReason: '+'; '.join(row['reasons'])+'\n')
-        result['withheld_alert']=notify('digest-withheld:'+end.date().isoformat(),'\n'.join(lines),db_path)
+        result['withheld_alert']=notify(
+            'digest-withheld:'+end.date().isoformat(),
+            withheld_alert_text(withheld_report.values()),db_path,
+        )
     return result
+
+
+def withheld_alert_text(rows):
+    lines=['These issues kept listings out of the weekly email. The app will reconsider them on later runs.', '']
+    seen=set()
+    for row in sorted(rows,key=lambda item:(item['date'],item['title'])):
+        conflicts=row.get('conflicts',[])
+        for conflict in conflicts:
+            key=tuple(sorted(conflict['show_ids']))
+            if key in seen:
+                continue
+            seen.add(key)
+            dates=' / '.join(sorted(conflict['times']))
+            lines.extend([
+                f"{conflict['title']} | {row['venue']}",
+                f"Unverified listings: {dates}",
+                "Check the venue or ticket seller to confirm whether both performances are scheduled.",
+                '',
+            ])
+        explained={conflict['explanation'] for conflict in conflicts}
+        other_reasons=[reason for reason in row['reasons'] if reason not in explained]
+        if other_reasons:
+            lines.extend([f"{row['date']} | {row['title']} | {row['venue']}",'Reason: '+'; '.join(other_reasons),''])
+    return '\n'.join(lines)
 
 
 def main():

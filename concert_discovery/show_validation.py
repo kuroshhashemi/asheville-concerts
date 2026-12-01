@@ -6,6 +6,7 @@ from concert_discovery.ticket_destinations import generic_destination
 
 def partition(shows,catalog,db_path):
     reasons={}
+    conflicts_by_show={}
     for s in shows:
         missing=[label for key,label in (('title','title'),('venue_id','venue'),('performance_start','date')) if not s.get(key)]
         try:datetime.fromisoformat(s.get('performance_start',''))
@@ -21,8 +22,11 @@ def partition(shows,catalog,db_path):
     for conflict in conflicts(candidates,valid,pages):
         explanation=conflict['reason']+': '+' / '.join(conflict['times'])
         for sid in conflict['show_ids']:
-            if any(s['show_id']==sid for s in shows):reasons.setdefault(sid,[]).append(explanation)
+            if any(s['show_id']==sid for s in shows):
+                reasons.setdefault(sid,[]).append(explanation)
+                conflicts_by_show.setdefault(sid,[]).append({**conflict,'explanation':explanation})
     held=[{'show_id':s['show_id'],'dedupe_key':s['dedupe_key'],'title':s.get('title') or '(untitled)',
            'date':s.get('performance_start') or '(missing)','venue':s.get('venue_name') or s.get('venue_id') or '(missing)',
-           'reasons':sorted(set(reasons[s['show_id']]))} for s in shows if s['show_id'] in reasons]
+           'reasons':sorted(set(reasons[s['show_id']])),
+           'conflicts':conflicts_by_show.get(s['show_id'],[])} for s in shows if s['show_id'] in reasons]
     return [s for s in shows if s['show_id'] not in reasons],held
