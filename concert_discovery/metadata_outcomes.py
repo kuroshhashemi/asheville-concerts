@@ -81,7 +81,15 @@ def synchronize(db_path=DATABASE_PATH):
    checked=latest.get('checked_at') or (p.get('observed_at') if p else None)
    retry=s.get('on_sale_at')
    if checked and state=='blocked':retry=(datetime.fromisoformat(checked.replace('Z','+00:00'))+timedelta(days=1)).isoformat()
-   put('show',key,'tickets',state,checked,retry,'Tickets available, but price extraction failed' if failed and latest.get('status')=='available' else latest.get('status') if failed else g.get('Reason','Sold Out' if s.get('sold_out') else 'Saved price or resale'))
+   detail=g.get('Reason','Sold Out' if s.get('sold_out') else 'Saved price or resale')
+   if failed:
+    if latest.get('status')=='available':
+     detail='Tickets available, but price extraction failed'
+    elif latest.get('http_status'):
+     detail=f"Direct ticket-page request returned HTTP {latest['http_status']}."
+    else:
+     detail=latest.get('detail') or latest.get('status')
+   put('show',key,'tickets',state,checked,retry,detail)
    for f,good in (('date',s.get('performance_start')),('venue',s.get('venue_name')),('title',s.get('title')),('type',s.get('event_classification'))):
     put('show',key,f,'complete' if good else 'pending',detail='Saved source data or classification')
   for vid in {s['venue_id'] for s in shows}:

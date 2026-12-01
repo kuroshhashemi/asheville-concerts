@@ -2,6 +2,7 @@
 from datetime import datetime,timezone,timedelta
 from urllib.parse import urlsplit
 from pathlib import Path
+from concert_discovery.ticket_check_detail import ensure_detail_column
 from concert_discovery.storage import connect,DATABASE_PATH,utc_now
 from concert_discovery.api_sources import secret
 from concert_discovery.prices import load,for_show,from_ticket_markup,save,url_key
@@ -29,6 +30,7 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,workers=1,priority_ids=None
     prices=load();seen=set();cutoff=(datetime.now(timezone.utc)-timedelta(days=1)).isoformat()
     with connect(db_path) as c:
         c.execute('CREATE TABLE IF NOT EXISTS brightdata_price_checks(url_key TEXT PRIMARY KEY,checked_at TEXT,status TEXT)')
+        ensure_detail_column(c, "brightdata_price_checks")
         recent={r[0] for r in c.execute("SELECT url_key FROM brightdata_price_checks WHERE (status='priced' AND checked_at>=?) OR checked_at>=?",(cutoff,(datetime.now(timezone.utc)-timedelta(days=1)).isoformat()))}
     jobs=[]
     for show in sorted(shows,key=lambda s:(s['show_id'] not in priority_ids if priority_ids else False,for_show(s,prices) is not None,not bool(s.get('just_announced')),s.get('performance_start',''))):
@@ -45,8 +47,9 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,workers=1,priority_ids=None
         try:
             response=requests.post('https://api.brightdata.com/request',headers={'Authorization':'Bearer '+key},
                 json={'zone':zone,'url':url,'format':'raw'},timeout=90)
-            return url,identity,response.status_code,response.text
-        except requests.RequestException:return url,identity,0,''
+            return url,identity,response.status_code,response.text,""
+        except requests.Timeout:return url,identity,0,'','Price service request timed out.'
+        except requests.RequestException:return url,identity,0,'','Could not connect to the price service.'
     from concurrent.futures import ThreadPoolExecutor
     workers=max(1,min(workers,3))
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -57,18 +60,20 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,workers=1,priority_ids=None
                 batch.append(job);result['brightdata_requests']+=1
             if not batch:break
             stop=False
-            for url,identity,http,markup in pool.map(fetch,batch):
+            for url,identity,http,markup,detail in pool.map(fetch,batch):
                 price=from_ticket_markup(url,markup) if http==200 else None
                 if markup and http==200:
                     from concert_discovery.availability import record_ticket_page
                     record_ticket_page(url,markup,db_path)
                 status='priced' if price else 'unavailable' if http==200 else 'failed'
+                if not price and not detail:
+                    detail = f'Price service returned HTTP {http}.' if http!=200 else 'Price service returned a page, but no supported ticket price could be extracted.'
                 if price:
                     save({'source_url':url,'source_name':'Bright Data ticket provider'},price)
                     result['brightdata_prices_saved']+=1
                 else:result['brightdata_failed']+=1
                 with connect(db_path) as c:
-                    c.execute('INSERT OR REPLACE INTO brightdata_price_checks VALUES(?,?,?)',(identity,utc_now(),status))
+                    c.execute('INSERT OR REPLACE INTO brightdata_price_checks(url_key,checked_at,status,detail) VALUES(?,?,?,?)',(identity,utc_now(),status,detail))
                     if markup and http==200:
                         from concert_discovery.source_links import schema,encode_markup
                         schema(c);c.execute('INSERT OR REPLACE INTO identity_page_cache VALUES(?,?,?,?)',(url,encode_markup(markup),http,utc_now()))

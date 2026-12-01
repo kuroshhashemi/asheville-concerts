@@ -2,13 +2,14 @@
 from datetime import datetime,timezone,timedelta
 from urllib.parse import urlsplit
 from concert_discovery.storage import connect,DATABASE_PATH,utc_now
+from concert_discovery.ticket_check_detail import ensure_detail_column, browser_failure
 from concert_discovery.prices import load,for_show,from_ticket_markup,save,url_key
 
 def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids=None):
     import re
     from concert_discovery.discovery import get_shows
     from datetime import date
-    from playwright.sync_api import sync_playwright
+    from playwright.sync_api import sync_playwright, TimeoutError as BrowserTimeout
     shows=get_shows(db_path) if shows is None else shows
     shows=[s for s in shows if str(s.get('performance_start',''))[:10]>=date.today().isoformat()]
     prices=load();cutoff=(datetime.now(timezone.utc)-timedelta(days=1)).isoformat()
@@ -29,6 +30,7 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
     blocked=set();seen=set();result={'rendered_price_pages':0,'rendered_prices_saved':0}
     with connect(db_path) as c:
         c.execute('CREATE TABLE IF NOT EXISTS '+table+'(url_key TEXT PRIMARY KEY,checked_at TEXT,status TEXT)')
+        ensure_detail_column(c, table)
         recent={r[0] for r in c.execute('SELECT url_key FROM '+table+" WHERE (status IN ('priced','sold_out') AND checked_at>=?) OR checked_at>=?",(cutoff,(datetime.now(timezone.utc)-timedelta(days=1)).isoformat()))}
         # A failed event URL is not evidence that every event on this host is blocked.
     with sync_playwright() as p:
@@ -52,8 +54,13 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                 if result['rendered_price_pages']>=limit:break
                 seen.add(key);result['rendered_price_pages']+=1;outcome='unavailable'
                 final_url=url;brevard_price=None;replacement_pending=False
+                stage='navigation';http_status=None;detail=''
                 try:
-                    page.goto(url,wait_until='domcontentloaded',timeout=90000 if remote else 15000)
+                    response=page.goto(url,wait_until='domcontentloaded',timeout=90000 if remote else 15000)
+                    http_status=response.status if response else None
+                    if http_status and http_status>=400:
+                        raise RuntimeError('Ticket page HTTP error')
+                    stage='controls'
                     final_url=page.url
                     host=(urlsplit(final_url).hostname or '').removeprefix('www.')
                     if final_url!=url and host in hosts:
@@ -64,11 +71,12 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                         alternate=replacement_ticket_link(page.content(),final_url,show)
                         if alternate:
                             replacement_pending=True
-                            page.goto(alternate,wait_until='domcontentloaded',timeout=30000)
+                            response=page.goto(alternate,wait_until='domcontentloaded',timeout=30000)
+                            http_status=response.status if response else None
                             page.locator('h1').first.wait_for(timeout=10000)
                             if not replacement_matches(page.content(),show):
                                 outcome='replacement_identity_unverified'
-                                with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+' VALUES(?,?,?)',(key,utc_now(),outcome))
+                                with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+'(url_key,checked_at,status,detail) VALUES(?,?,?,?)',(key,utc_now(),outcome,'Alternate ticket page did not match the show'))
                                 continue
                             replacement_pending=False
                             final_url=page.url;host=(urlsplit(final_url).hostname or '').removeprefix('www.')
@@ -87,6 +95,7 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                         brevard_price=collect(page)
                     elif host in ('wl.seetickets.us','wl.eventim.us'):page.locator('#eventview select[id^="tt_"]').first.wait_for(timeout=30000)
                     else:page.locator('h1').first.wait_for(timeout=15000)
+                    stage='extraction'
                     markup=page.content()
                     from concert_discovery.availability import record_ticket_page
                     record_ticket_page(url,markup,db_path)
@@ -104,14 +113,17 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                     else:
                         from concert_discovery.availability import access_condition,ticket_page_status
                         outcome=access_condition(final_url,markup) or ticket_page_status(final_url,markup) or 'unavailable'
-                except Exception:
+                        if outcome=='unavailable':
+                            detail=browser_failure(http_status,markup,stage,False)
+                            outcome='blocked' if 'challenge' in detail else 'unavailable'
+                except Exception as error:
                     if replacement_pending:
-                        with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+' VALUES(?,?,?)',(key,utc_now(),'replacement_identity_unverified'))
+                        with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+'(url_key,checked_at,status,detail) VALUES(?,?,?,?)',(key,utc_now(),'replacement_identity_unverified','Alternate ticket page could not be verified'))
                         continue
                     # Sold-out pages have no price selector. Preserve their explicit
                     # notice rather than treating that as a provider-wide failure.
                     from concert_discovery.availability import ticket_page_status,record_ticket_page
-                    try:markup=page.content()
+                    try:markup=page.content() if stage!='navigation' else ''
                     except Exception:markup=''
                     from concert_discovery.availability import access_condition
                     from concert_discovery.source_links import schema,encode_markup
@@ -125,7 +137,9 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                     if price:
                         save({'source_url':url,'source_name':'Rendered ticket provider'},price)
                         result['rendered_prices_saved']+=1;outcome='priced'
-                    else:outcome=condition or status or 'blocked_or_unavailable'
-                with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+' VALUES(?,?,?)',(key,utc_now(),outcome))
+                    else:
+                        outcome=condition or status or 'blocked'
+                        detail=browser_failure(http_status,markup,stage,isinstance(error,BrowserTimeout))
+                with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+'(url_key,checked_at,status,detail) VALUES(?,?,?,?)',(key,utc_now(),outcome,detail))
         finally:browser.close()
     return result
