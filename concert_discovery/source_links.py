@@ -73,7 +73,7 @@ def page_candidates(markup,names,base_url,artist_page=False):
 
 
 class PageReader:
-    def __init__(self,db_path,budget=40):self.db_path=db_path;self.remaining=budget
+    def __init__(self,db_path,budget=40):self.db_path=db_path;self.remaining=budget;self.cache_hits=0
     def get(self,url):
         parsed=urlparse(url)
         # Only externally sourced HTTPS pages; never crawl local services or send API credentials.
@@ -81,6 +81,7 @@ class PageReader:
         with connect(self.db_path) as c:
             schema(c);row=c.execute("SELECT markup,status,checked_at FROM identity_page_cache WHERE url=? AND checked_at>=datetime('now', '-1 day')",(url,)).fetchone()
         if row:
+            self.cache_hits+=1
             markup=decode_markup(row[0]) if row[1]==200 else None
             if markup:
                 from concert_discovery.ticket_destinations import event_page
@@ -159,7 +160,7 @@ def discover(db_path,budget=40,artist_ids=None):
             with connect(db_path) as c:
                 for sid in ids[row['display_name']]:record(c,row['artist_id'],sid,row['url'],'Provider-linked artist page');found+=1
         if reader.remaining<=0:break
-    return {'source_candidates_found':found,'page_requests':budget-reader.remaining}
+    return {'source_candidates_found':found,'page_requests':budget-reader.remaining,'artist_page_cache_hits':reader.cache_hits}
 
 
 def apply_candidates(artist,db_path):

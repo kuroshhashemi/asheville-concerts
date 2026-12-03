@@ -53,6 +53,7 @@ def refresh(db_path=DATABASE_PATH,limit=12,shows=None,force=False,priority_ids=N
             if checked and checked['checked_at']>=cutoff and (checked['status']!='priced' or for_show(show,prices) is not None):continue
             cached=c.execute('SELECT * FROM identity_page_cache WHERE url=? AND checked_at>=?',(url,cutoff)).fetchone()
         if cached:
+            reader.cache_hits+=1
             markup=decode_markup(cached['markup']) if cached['status']==200 else None
             status=cached['status'];checked_at=cached['checked_at']
         else:
@@ -93,5 +94,6 @@ def refresh(db_path=DATABASE_PATH,limit=12,shows=None,force=False,priority_ids=N
             c.execute('INSERT OR REPLACE INTO ticket_price_checks VALUES(?,?,?,?,?,?)',(key,url,checked_at,outcome,status,detail))
         result['price_pages_checked']+=1
     result['price_page_requests']=limit-reader.remaining
+    result['price_page_cache_hits']=reader.cache_hits
     result['price_providers_blocked']=sorted(blocked)
     return result

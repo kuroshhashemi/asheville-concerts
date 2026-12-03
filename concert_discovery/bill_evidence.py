@@ -88,14 +88,19 @@ def enrich_events(events,db_path=DATABASE_PATH,budget=None):
  cutoff=(datetime.now(timezone.utc)-timedelta(days=30)).isoformat()
  retry_after=(datetime.now(timezone.utc)-timedelta(days=1)).isoformat()
  grouped={}
+ page_hits=set()
+ evidence_hits=0
  for e in events:
   if str(e.get('performance_start',''))[:10]<datetime.now().date().isoformat():continue
   url=e.get('source_url','');parsed=urlparse(url)
   if parsed.scheme not in ('http','https') or parsed.hostname in ('open.spotify.com','api.spotify.com'):continue
   prior=cache.get(e['source_key'])
-  if prior and prior['checked_at']>=(retry_after if prior['state']=='failed' else cutoff) and (prior['state']=='failed' or versions.get(e['source_key'])==3):continue
+  if prior and prior['checked_at']>=(retry_after if prior['state']=='failed' else cutoff) and (prior['state']=='failed' or versions.get(e['source_key'])==3):
+   evidence_hits+=1
+   continue
   page=pages.get(url)
   if page and page['checked_at']>=(retry_after if page['state']=='failed' else cutoff):
+   page_hits.add(url)
    if page['state']=='success':
     with connect(db_path) as c:save(c,e,inspect(decode_markup(page['markup'])))
    continue
@@ -116,6 +121,8 @@ def enrich_events(events,db_path=DATABASE_PATH,budget=None):
     for event in grouped[url]:
      if not error:save(c,event,inspect(markup))
      else:c.execute('INSERT INTO bill_evidence VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(source_key) DO UPDATE SET checked_at=excluded.checked_at,state=excluded.state',(event['source_key'],url,'unknown',None,'[]','Description unavailable; category remains unverified',utc_now(),'failed'))
+ print(f'Event description cache: {len(page_hits)} saved page URLs reused, '
+       f'{evidence_hits} saved evidence entries reused, {len(urls)} page fetches.',flush=True)
  return len(urls)
 
 def apply(c,event):
