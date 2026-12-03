@@ -1,12 +1,22 @@
 """Cached advertised prices; unknown values are never inferred as free."""
 import json
+import re
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 def url_key(url):
     p=urlsplit(url or '')
-    return p.netloc.lower().removeprefix('www.')+unquote(p.path).rstrip('/')
+    host=p.netloc.lower().removeprefix('www.')
+    path=unquote(p.path).rstrip('/')
+    if host=='etix.com':
+        event=re.match(r'^/ticket/p/(\d+)(?:/|$)',path)
+        if event:
+            path='/ticket/p/'+event[1]
+    return host+path
+
+def normalize_price_key(key):
+    return url_key('https://'+key)
 
 def rounded(value):
     return int(Decimal(str(value)).quantize(Decimal('1'),rounding=ROUND_HALF_UP))
@@ -21,7 +31,14 @@ def label(price):
 
 def load():
     path=Path(__file__).parent/'assets/ticket-prices.json'
-    return json.loads(path.read_text()) if path.exists() else {}
+    prices={}
+    for key,value in (json.loads(path.read_text()) if path.exists() else {}).items():
+        key=normalize_price_key(key)
+        saved=prices.get(key,{})
+        rank=lambda price:(bool(price.get('includes_fees')),price.get('observed_at') or price.get('checked_at') or '')
+        if rank(value)>=rank(saved):
+            prices[key]=value
+    return prices
 
 def for_show(show,prices):
     urls=[show.get('official_event_url'),show.get('ticket_url')]+[s['source_url'] for s in show.get('sources',[])]

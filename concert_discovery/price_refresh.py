@@ -6,7 +6,7 @@ remain usable when a ticket provider blocks access. Failed checks retry daily.
 from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit
 from concert_discovery.storage import connect, DATABASE_PATH, utc_now
-from concert_discovery.prices import load, for_show, from_ticket_markup, save, url_key
+from concert_discovery.prices import load, for_show, from_ticket_markup, save, url_key, normalize_price_key
 from concert_discovery.source_links import PageReader, schema as page_schema, decode_markup
 
 PROVIDERS={'etix.com','tixr.com','dice.fm','link.dice.fm','eventbrite.com','sierranevada.com',
@@ -28,6 +28,9 @@ def refresh(db_path=DATABASE_PATH,limit=12,shows=None,force=False,priority_ids=N
     blocked=set();seen=set()
     with connect(db_path) as c:
         schema(c)
+        attempts={}
+        for row in c.execute('SELECT url_key,checked_at,status FROM ticket_price_checks ORDER BY checked_at'):
+            attempts[normalize_price_key(row['url_key'])]=row
         blocked.update((urlsplit(r['url']).hostname or '').removeprefix('www.') for r in c.execute(
           "SELECT url FROM ticket_price_checks WHERE status IN ('blocked','error') AND checked_at>=?",(cutoff,)))
     # Unknown prices first, then oldest known ones; shared URLs checked once.
@@ -46,7 +49,7 @@ def refresh(db_path=DATABASE_PATH,limit=12,shows=None,force=False,priority_ids=N
         seen.add(key)
         with connect(db_path) as c:
             schema(c);page_schema(c)
-            checked=c.execute('SELECT checked_at,status FROM ticket_price_checks WHERE url_key=?',(key,)).fetchone()
+            checked=attempts.get(key)
             if checked and checked['checked_at']>=cutoff and (checked['status']!='priced' or for_show(show,prices) is not None):continue
             cached=c.execute('SELECT * FROM identity_page_cache WHERE url=? AND checked_at>=?',(url,cutoff)).fetchone()
         if cached:

@@ -3,7 +3,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlsplit
 from concert_discovery.storage import connect
-from concert_discovery.prices import load, for_show, url_key
+from concert_discovery.prices import load, for_show, url_key, normalize_price_key
 
 
 def report(shows, prices=None, db_path=None):
@@ -14,7 +14,7 @@ def report(shows, prices=None, db_path=None):
         for table in ('ticket_price_checks','brightdata_price_checks','rendered_price_checks','cloud_rendered_price_checks','ticketmaster_price_checks'):
             if table not in tables:continue
             for row in c.execute('SELECT * FROM '+table):
-                r=dict(row);key=r.get('url_key') or r.get('event_id');r['collector']=table
+                r=dict(row);key=normalize_price_key(r['url_key']) if r.get('url_key') else r.get('event_id');r['collector']=table
                 attempts.setdefault(key,[]).append(r)
         if 'identity_page_cache' in tables:
             pages={url_key(r['url']):dict(r) for r in c.execute('SELECT url,status,markup,checked_at FROM identity_page_cache')}

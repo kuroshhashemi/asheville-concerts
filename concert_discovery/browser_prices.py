@@ -3,7 +3,7 @@ from datetime import datetime,timezone,timedelta
 from urllib.parse import urlsplit
 from concert_discovery.storage import connect,DATABASE_PATH,utc_now
 from concert_discovery.ticket_check_detail import ensure_detail_column, browser_failure
-from concert_discovery.prices import load,for_show,from_ticket_markup,save,url_key
+from concert_discovery.prices import load,for_show,from_ticket_markup,save,url_key,normalize_price_key
 
 def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids=None):
     import re
@@ -31,7 +31,11 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
     with connect(db_path) as c:
         c.execute('CREATE TABLE IF NOT EXISTS '+table+'(url_key TEXT PRIMARY KEY,checked_at TEXT,status TEXT)')
         ensure_detail_column(c, table)
-        recent={r[0] for r in c.execute('SELECT url_key FROM '+table+" WHERE (status IN ('priced','sold_out') AND checked_at>=?) OR checked_at>=?",(cutoff,(datetime.now(timezone.utc)-timedelta(days=1)).isoformat()))}
+        attempts={}
+        for row in c.execute('SELECT url_key, checked_at FROM '+table):
+            event_key=normalize_price_key(row['url_key'])
+            attempts[event_key]=max(attempts.get(event_key,''),row['checked_at'])
+        recent={key for key,checked in attempts.items() if checked>=cutoff}
         # A failed event URL is not evidence that every event on this host is blocked.
     with sync_playwright() as p:
         chrome=Path('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
@@ -48,7 +52,7 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
         page=browser.new_page()
         page.route('**/*',lambda route:route.abort() if route.request.resource_type in ('image','media','font') else route.continue_())
         try:
-            for show in sorted(shows,key=lambda s:(s['show_id'] not in priority_ids if priority_ids else False,not bool(s.get('just_announced')),s['performance_start'])):
+            for show in sorted(shows,key=lambda s:(attempts.get(url_key(s.get('ticket_url')),''),s['show_id'] not in priority_ids if priority_ids else False,not bool(s.get('just_announced')),s['performance_start'])):
                 url=show.get('ticket_url') or '';host=(urlsplit(url).hostname or '').removeprefix('www.');key=url_key(url)
                 if urlsplit(url).scheme!='https' or host not in hosts or key in seen or key in recent or for_show(show,prices) or show.get('sold_out') or show.get('on_sale_label'):continue
                 if result['rendered_price_pages']>=limit:break

@@ -12,8 +12,8 @@ def compact(db_path=DATABASE_PATH):
         exists = connection.execute("SELECT 1 FROM sqlite_master WHERE name='identity_page_cache'").fetchone()
         if exists:
             # These pages are already expired for matching after seven days.
-            # Keep a month for debugging; durable identity evidence lives elsewhere.
-            connection.execute("DELETE FROM identity_page_cache WHERE checked_at < datetime('now','-30 days')")
+            # Keep seven days; durable identity evidence lives elsewhere.
+            connection.execute("DELETE FROM identity_page_cache WHERE checked_at < datetime('now','-7 days')")
             for url, markup in connection.execute("SELECT url,markup FROM identity_page_cache").fetchall():
                 if markup and not markup.startswith('zlib64:'):
                     connection.execute("UPDATE identity_page_cache SET markup=? WHERE url=?", (encode_markup(markup), url))

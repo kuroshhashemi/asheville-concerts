@@ -23,7 +23,7 @@ def record(c,entity_type,key,field,status,checked=None,retry=None,detail='',now=
 
 def synchronize(db_path=DATABASE_PATH):
  from concert_discovery.discovery import get_shows
- from concert_discovery.prices import load,for_show,url_key
+ from concert_discovery.prices import load,for_show,url_key,normalize_price_key
  from concert_discovery.pricing_health import report
  shows=get_shows(db_path);prices=load();_,ticket_gaps=report(shows,prices,db_path);gaps={r['Tickets']:r for r in ticket_gaps}
  artists={a['artist_id']:a for s in shows for a in s['headliners']}
@@ -35,7 +35,7 @@ def synchronize(db_path=DATABASE_PATH):
   artwork={r['artist_id']:r for r in rows('artwork_checks')}
   ticket_checks={}
   for table in ('ticket_price_checks','brightdata_price_checks','rendered_price_checks','cloud_rendered_price_checks','ticketmaster_price_checks'):
-   for r in rows(table):ticket_checks.setdefault(r.get('url_key') or r.get('event_id'),[]).append(r)
+   for r in rows(table):ticket_checks.setdefault(normalize_price_key(r['url_key']) if r.get('url_key') else r.get('event_id'),[]).append(r)
   provider_checks={r['provider']:r for r in rows('growth_provider_checks')}
   growth_queue={r['spotify_id']:r for r in rows('growth_queue')}
   jobs={r['artist_id']:r for r in rows('artist_matching_jobs')};images={r['artist_id']:r for r in rows('artist_images')};hist={r['spotify_id']:r for r in rows('history_checks')};metrics={}

@@ -101,7 +101,9 @@ def parse_calendar(html, today=None, days=None,source_name='OrangePeelOfficial',
             artist_spotify_links={}, performers=performers, ticket_availability=text_availability(n.text()),
             event_status='cancelled' if cancelled else 'scheduled',category_text=n.text())
         from concert_discovery.prices import advertised
-        events[url]['advertised_price']=advertised(n.text())
+        # The exact label in this event card is explicit free admission.
+        free_label=any(' '.join(node.text().split()).casefold()=='free show' for node in nodes)
+        events[url]['advertised_price']={'min':0,'max':0,'includes_fees':True} if free_label else advertised(n.text())
     if not events:
         raise ValueError('Official calendar returned no parseable concerts; retain prior data and inspect source.')
     return sorted(events.values(), key=lambda e:e['performance_start'])
