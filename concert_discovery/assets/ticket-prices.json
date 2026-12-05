@@ -2496,14 +2496,14 @@
     "source_url": "https://www.jambase.com/show/holy-sons-ayurprana-listening-room-20261205"
   },
   "thegreyeagle.com/event/the-lemon-twigs-2/grey-eagle-music-hall/asheville-north-carolina": {
-    "min": 31.25,
-    "max": 31.25,
+    "min": 36.4,
+    "max": 36.4,
     "from_price": false,
     "source_url": "https://www.thegreyeagle.com/event/the-lemon-twigs-2/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:18.940657+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.196161+00:00"
   },
   "songkick.com/concerts/43374297-lemon-twigs-at-grey-eagle-music-hall": {
     "min": 31.25,
@@ -2594,8 +2594,8 @@
     "source_url": "https://www.thegreyeagle.com/event/bill-kirchen-and-the-two-turtle-doves-honky-tonk-holiday-show/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.162884+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.372083+00:00"
   },
   "etix.com/ticket/p/84264342": {
     "min": 35.9,
@@ -2613,8 +2613,8 @@
     "source_url": "https://www.thegreyeagle.com/event/the-2026-christmas-yarn-ball/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.195794+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.411006+00:00"
   },
   "etix.com/ticket/p/89472889": {
     "min": 27.66,
@@ -2650,8 +2650,8 @@
     "source_url": "https://www.thegreyeagle.com/event/golden-folk-sessions-23/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.219299+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.431715+00:00"
   },
   "etix.com/ticket/p/70735584": {
     "min": 14.3,
@@ -2741,8 +2741,8 @@
     "source_url": "https://www.thegreyeagle.com/event/willi-carlisle-the-universal-bubba-tour/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.832489+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.051947+00:00"
   },
   "songkick.com/concerts/43442873-willi-carlisle-at-grey-eagle-music-hall": {
     "min": 30.75,
@@ -2769,8 +2769,8 @@
     "source_url": "https://www.thegreyeagle.com/event/the-asheville-mountain-boys-album-release-show/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.994895+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.187713+00:00"
   },
   "etix.com/ticket/p/60868627": {
     "min": 22.51,
@@ -2806,8 +2806,8 @@
     "source_url": "https://www.thegreyeagle.com/event/thao-full-band-show-me-tour/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.135658+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.306061+00:00"
   },
   "etix.com/ticket/p/37997297": {
     "min": 32.78,
@@ -2843,10 +2843,10 @@
     "max": 50.0,
     "from_price": false,
     "source_url": "https://sierranevada.com/event/somewhat-petty",
-    "source": "SierraOfficial",
+    "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:29.289317+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:18.179997+00:00"
   },
   "tixr.com/groups/revivalavl/events/brigitte-calls-me-baby-irreversible-tour-198119": {
     "min": 32.57,
@@ -3249,20 +3249,20 @@
     "max": 31.75,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/45954045/hans-williams-asheville-grey-eagle-music-hall?partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T01:48:00+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:56:05.418077+00:00"
   },
   "etix.com/ticket/p/88737066": {
     "min": 51.55,
     "max": 51.55,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/88737066/vacations-asheville-the-orange-peel?cobrand=1161&partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T01:48:04+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:57:23.702754+00:00"
   },
   "harrahscherokeecenterasheville.com/events/2026-craft-fair-of-the-southern-highlands-oct-15": {
     "min": 12.0,
@@ -3366,13 +3366,13 @@
   },
   "etix.com/ticket/p/49207036": {
     "min": 45.85,
-    "max": 56.7,
+    "max": 45.85,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/49207036/maria-bamford-asheville-the-orange-peel?cobrand=1161&partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T01:48:42+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:58:44.218192+00:00"
   },
   "sierranevada.com/event/terraoke-free-karaoke-night-5": {
     "min": 0,
@@ -3573,14 +3573,14 @@
     "observed_at": "2026-10-14T01:46:32+00:00"
   },
   "etix.com/ticket/p/62007139": {
-    "min": 16.5,
-    "max": 16.5,
+    "min": 17.0,
+    "max": 17.0,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/62007139/bronwyn-brevard-185-king-street",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T01:47:02+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:54:15.428080+00:00"
   },
   "etix.com/ticket/p/35388046": {
     "min": 5.0,
@@ -4543,14 +4543,14 @@
     "observed_at": "2026-10-14T04:53:41+00:00"
   },
   "wl.eventim.us/event/nate-smith-all-ages-show/699627": {
-    "min": 36.88,
-    "max": 48.83,
+    "min": 36.95,
+    "max": 36.95,
     "includes_fees": true,
     "source_url": "https://wl.eventim.us/event/nate-smith-all-ages-show/699627?afflky=ThirdRoom",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T04:53:41+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:58:46.030801+00:00"
   },
   "wl.eventim.us/event/mstic-w-grimmjoi/704466": {
     "min": 26.49,
@@ -4995,8 +4995,8 @@
     "source_url": "https://www.thegreyeagle.com/event/burlesque-brunch-49/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.313970+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.530904+00:00"
   },
   "thegreyeagle.com/event/candler-rice-debut-ep-release-show/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 22.1,
@@ -5005,8 +5005,8 @@
     "source_url": "https://www.thegreyeagle.com/event/candler-rice-debut-ep-release-show/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.399617+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.608629+00:00"
   },
   "thegreyeagle.com/event/hans-williams-2/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 31.75,
@@ -5015,8 +5015,8 @@
     "source_url": "https://www.thegreyeagle.com/event/hans-williams-2/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.717474+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.939430+00:00"
   },
   "thegreyeagle.com/event/14th-annual-django-reinhardt-birthday-celebration/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 30.75,
@@ -5025,8 +5025,8 @@
     "source_url": "https://www.thegreyeagle.com/event/14th-annual-django-reinhardt-birthday-celebration/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.759681+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.990446+00:00"
   },
   "jambase.com/show/brian-felix-organ-trio-little-jumbo-20261026": {
     "min": 0,
@@ -5061,8 +5061,8 @@
     "source_url": "https://www.jambase.com/show/kendall-street-company-oskar-blues-brewery-20261212",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:24.731674+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:56.872377+00:00"
   },
   "jambase.com/band/brian-felix-organ-trio": {
     "min": 0,
@@ -5450,8 +5450,8 @@
     "source_url": "https://www.thegreyeagle.com/event/chatham-county-line-winter-wilder-holiday-tour-2026/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.091879+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.315716+00:00"
   },
   "thegreyeagle.com/event/billy-jonas-band-welcome-the-new-year-family-concert-3/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 17.42,
@@ -5460,8 +5460,8 @@
     "source_url": "https://www.thegreyeagle.com/event/billy-jonas-band-welcome-the-new-year-family-concert-3/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.519182+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.708070+00:00"
   },
   "thegreyeagle.com/event/james-mcmurtry-and-the-martial-law-review/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 32.81,
@@ -5470,8 +5470,8 @@
     "source_url": "https://www.thegreyeagle.com/event/james-mcmurtry-and-the-martial-law-review/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.809245+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.033755+00:00"
   },
   "dice.fm/event/v3x25d-project-pat-16th-oct-eulogy-asheville-tickets": {
     "min": 70.32,
@@ -5510,10 +5510,10 @@
     "min": 0,
     "max": 0,
     "source_url": "https://www.jambase.com/show/dangermuffin-oskar-blues-brewery-20261231",
-    "source": "JamBase",
+    "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:25.684435+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:17.222110+00:00"
   },
   "jambase.com/band/dangermuffin": {
     "min": 0,
@@ -6159,7 +6159,7 @@
     "source": "Structured event data",
     "detail": "Advertised event price",
     "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:16:13.669997+00:00"
+    "observed_at": "2026-12-04T19:16:13+00:00"
   },
   "etix.com/ticket/p/61271182": {
     "min": 17.5,
@@ -6512,8 +6512,8 @@
     "source_url": "https://www.thegreyeagle.com/event/tropidelic-with-mihali-mellodose/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.936901+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.137978+00:00"
   },
   "wl.eventim.us/event/chmura/708863": {
     "min": 29.57,
@@ -6726,8 +6726,8 @@
     "source_url": "https://www.thegreyeagle.com/event/new-years-eve-with-electro-lust-auspicious-golden-fish/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.543536+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.727029+00:00"
   },
   "dice.fm/event/dkq76g-deer-tick-6th-nov-eulogy-asheville-tickets": {
     "min": 34.5,
@@ -7112,41 +7112,41 @@
     "source_url": "https://www.thegreyeagle.com/event/stevie-tombstone-dylan-walshe-and-jade-moore/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.490020+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.685282+00:00"
   },
   "dice.fm/event/pyxb78-gimme-gimme-disco-11th-dec-eulogy-asheville-tickets": {
     "min": 22.82,
     "max": 22.82,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/pyxb78-gimme-gimme-disco-11th-dec-eulogy-asheville-tickets?_branch_match_id=1657478011952725937&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
+    "source_url": "https://dice.fm/event/pyxb78-gimme-gimme-disco-11th-dec-eulogy-asheville-tickets?_branch_match_id=1657834464803092831&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:16:19.698049+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:44.482827+00:00"
   },
   "dice.fm/event/pyxb78": {
     "min": 22.82,
     "max": 22.82,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/pyxb78?_branch_match_id=1657478011952725937&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
+    "source_url": "https://dice.fm/event/pyxb78?_branch_match_id=1657834464803092831&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:16:19.732165+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:44.507658+00:00"
   },
   "agzl.app.link/hUt5Xv0zq7b": {
     "min": 22.82,
     "max": 22.82,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://agzl.app.link/hUt5Xv0zq7b?_p=c61c29c39d067af1e31b90fceab3",
+    "source_url": "https://agzl.app.link/hUt5Xv0zq7b?_p=c11733dc9b017af9eb038ffeec",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:16:19.767070+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:44.531881+00:00"
   },
   "link.dice.fm/Ta312b76e5a6": {
     "min": 22.82,
@@ -7155,8 +7155,8 @@
     "source_url": "https://link.dice.fm/Ta312b76e5a6",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:16:19.791777+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:44.548537+00:00"
   },
   "etix.com/ticket/p/74661543": {
     "min": 7.9,
@@ -7726,8 +7726,8 @@
     "source_url": "https://www.thegreyeagle.com/event/10th-annual-trolley-la-la-la-ft-brody-hunt-and-the-silent-knights/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.355264+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.568361+00:00"
   },
   "etix.com/ticket/p/92730894": {
     "min": 15.83,
@@ -7766,8 +7766,8 @@
     "source_url": "https://www.thegreyeagle.com/event/isaac-hadden-x-new-dawn-starkestra/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.009867+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.252333+00:00"
   },
   "thegreyeagle.com/event/larry-campbell-and-teresa-williams/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 32.81,
@@ -7776,8 +7776,8 @@
     "source_url": "https://www.thegreyeagle.com/event/larry-campbell-and-teresa-williams/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.087660+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.265727+00:00"
   },
   "thegreyeagle.com/event/andrew-scotchie-everyday-victories-album-release-show-w-datrian-johnson-mckinney/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 20.45,
@@ -7786,8 +7786,8 @@
     "source_url": "https://www.thegreyeagle.com/event/andrew-scotchie-everyday-victories-album-release-show-w-datrian-johnson-mckinney/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.112806+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.287167+00:00"
   },
   "thegreyeagle.com/event/an-evening-with-bring-out-yer-dead/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.6,
@@ -7796,8 +7796,8 @@
     "source_url": "https://www.thegreyeagle.com/event/an-evening-with-bring-out-yer-dead/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.182089+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.343124+00:00"
   },
   "etix.com/ticket/p/59187711": {
     "min": 45.85,
@@ -8034,8 +8034,8 @@
     "source_url": "https://www.thegreyeagle.com/event/jill-andrews/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.694164+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.910891+00:00"
   },
   "sierranevada.com/event/north-mississippi-allstars-4": {
     "min": 55.0,
@@ -8044,8 +8044,8 @@
     "source_url": "https://sierranevada.com/event/north-mississippi-allstars-4",
     "source": "SierraOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:29.263973+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:00.516649+00:00"
   },
   "dice.fm/event/lqa8ww-wild-pink-w-why-bonnie-3rd-mar-static-age-records-asheville-tickets": {
     "min": 24.25,
@@ -8148,8 +8148,8 @@
     "source_url": "https://www.thegreyeagle.com/event/amanda-anne-platt-the-honeycutters-the-holiday-spectacular-show-vi/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.268728+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.475168+00:00"
   },
   "thegreyeagle.com/event/gabe-quinn/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 20.2,
@@ -8158,8 +8158,8 @@
     "source_url": "https://www.thegreyeagle.com/event/gabe-quinn/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.158208+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.324464+00:00"
   },
   "dice.fm/event/ekgepy-brown-horse-13th-feb-eulogy-asheville-tickets": {
     "min": 22.04,
@@ -9001,8 +9001,8 @@
     "source_url": "https://theorangepeel.net/event/home-for-the-holidays-fundraiser/the-orange-peel/asheville-north-carolina/",
     "source": "OrangePeelOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:29.761146+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:00.886803+00:00"
   },
   "thegreyeagle.com/event/amelia-day-2/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 20.91,
@@ -9011,8 +9011,8 @@
     "source_url": "https://www.thegreyeagle.com/event/amelia-day-2/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.061211+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.243138+00:00"
   },
   "dice.fm/event/w8355x-rose-city-band-w-glyders-19th-mar-eulogy-asheville-tickets": {
     "min": 25.35,
@@ -9096,8 +9096,8 @@
     "source_url": "https://www.thegreyeagle.com/event/rasputina/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.271955+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.416158+00:00"
   },
   "dice.fm/event/783mxv-from-exhaustion-to-passion-with-madelyn-ilana-yael-terramel-weisbach-12th-dec-ayurprana-listening-room-asheville-tickets": {
     "min": 40.24,
@@ -9270,8 +9270,8 @@
     "source_url": "https://www.thegreyeagle.com/event/queen-bee-the-honeylovers-holiday-show-w-shana-tucker/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:18.975212+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.224120+00:00"
   },
   "thegreyeagle.com/event/a-beloved-holiday/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 11.3,
@@ -9280,8 +9280,8 @@
     "source_url": "https://www.thegreyeagle.com/event/a-beloved-holiday/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.034898+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.272172+00:00"
   },
   "thegreyeagle.com/event/the-get-right-band-supatight-summer-in-the-winter-beach-bash-3/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 19.45,
@@ -9290,8 +9290,8 @@
     "source_url": "https://www.thegreyeagle.com/event/the-get-right-band-supatight-summer-in-the-winter-beach-bash-3/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.644365+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.864701+00:00"
   },
   "thegreyeagle.com/event/songwriter-round-with-pierce-edens-laura-blackley-and-dave-desmelik/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 12.0,
@@ -9300,8 +9300,8 @@
     "source_url": "https://www.thegreyeagle.com/event/songwriter-round-with-pierce-edens-laura-blackley-and-dave-desmelik/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.881892+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.090952+00:00"
   },
   "etix.com/ticket/p/42353546": {
     "min": 5.0,
@@ -9320,8 +9320,8 @@
     "source_url": "https://www.thegreyeagle.com/event/first-day-back-w-frail-cash-only-tonys/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.913729+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.117546+00:00"
   },
   "wl.eventim.us/event/HerShe-ASHEVILLE/712325": {
     "min": 31.19,
@@ -9414,8 +9414,8 @@
     "source_url": "https://www.thegreyeagle.com/event/the-moth-presents-asheville-storyslam-anything-goes/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.243230+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.452614+00:00"
   },
   "thegreyeagle.com/event/the-totally-awesome-80s-burlesque-show/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.0,
@@ -9424,8 +9424,8 @@
     "source_url": "https://www.thegreyeagle.com/event/the-totally-awesome-80s-burlesque-show/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.424478+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.630924+00:00"
   },
   "dice.fm/event/vvp56v-the-listening-room-live-hip-hop-creative-mixer-7th-jan-eulogy-asheville-tickets": {
     "min": 18.73,
@@ -9522,8 +9522,8 @@
     "source_url": "https://www.thegreyeagle.com/event/big-blue-w-derian-blane/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.066976+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.297342+00:00"
   },
   "thegreyeagle.com/event/tom-fenton-the-rhythmic-revolution-w-fake-id/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 11.3,
@@ -9542,8 +9542,8 @@
     "source_url": "https://www.thegreyeagle.com/event/coverfest-vi-benefit-concert-for-asheville-middle-school/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.669338+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.886556+00:00"
   },
   "thegreyeagle.com/event/tom-fenton-the-rhythmic-revolution-fake-id/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 11.3,
@@ -9552,8 +9552,8 @@
     "source_url": "https://www.thegreyeagle.com/event/tom-fenton-the-rhythmic-revolution-fake-id/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.464944+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.664146+00:00"
   },
   "thegreyeagle.com/event/blue-country-line-dance-w-goldfish-yearbook-johanna-wacker-acelia/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 11.3,
@@ -9562,8 +9562,8 @@
     "source_url": "https://www.thegreyeagle.com/event/blue-country-line-dance-w-goldfish-yearbook-johanna-wacker-acelia/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.593651+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.769934+00:00"
   },
   "thegreyeagle.com/event/the-moth-presents-asheville-storyslam-signs/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 22.21,
@@ -9572,8 +9572,8 @@
     "source_url": "https://www.thegreyeagle.com/event/the-moth-presents-asheville-storyslam-signs/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.618768+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.841861+00:00"
   },
   "thegreyeagle.com/event/asheville-vaudeville-brunch-5/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.0,
@@ -9582,8 +9582,8 @@
     "source_url": "https://www.thegreyeagle.com/event/asheville-vaudeville-brunch-5/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.784265+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.013460+00:00"
   },
   "thegreyeagle.com/event/asheville-vaudeville-brunch-6/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.0,
@@ -9592,8 +9592,8 @@
     "source_url": "https://www.thegreyeagle.com/event/asheville-vaudeville-brunch-6/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.306188+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.444220+00:00"
   },
   "thegreyeagle.com/event/asheville-vaudeville-brunch-7/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.0,
@@ -9602,8 +9602,8 @@
     "source_url": "https://www.thegreyeagle.com/event/asheville-vaudeville-brunch-7/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.350140+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.480322+00:00"
   },
   "thegreyeagle.com/event/asheville-vaudeville-brunch-8/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.0,
@@ -9612,8 +9612,8 @@
     "source_url": "https://www.thegreyeagle.com/event/asheville-vaudeville-brunch-8/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.374603+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.500957+00:00"
   },
   "dice.fm/event/qnx9np-broadway-rave-a-musical-theatre-dance-party-16th-jan-eulogy-asheville-tickets": {
     "min": 22.82,
@@ -9710,8 +9710,8 @@
     "source_url": "https://theorangepeel.net/event/holly-jolly-night-market/the-orange-peel/asheville-north-carolina/",
     "source": "OrangePeelOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:29.899021+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:00.994406+00:00"
   },
   "thegreyeagle.com/event/sold-out-20th-annual-holiday-liquor-dance-party-ft-dj-marley-carroll/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 29.75,
@@ -9720,8 +9720,8 @@
     "source_url": "https://www.thegreyeagle.com/event/sold-out-20th-annual-holiday-liquor-dance-party-ft-dj-marley-carroll/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.291090+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.499896+00:00"
   },
   "thegreyeagle.com/event/train-songz-presents-live-bluegrass-asheville-w-the-nature-boys-mark-lavengood-appalachia-haze/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.6,
@@ -9730,8 +9730,8 @@
     "source_url": "https://www.thegreyeagle.com/event/train-songz-presents-live-bluegrass-asheville-w-the-nature-boys-mark-lavengood-appalachia-haze/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:19.969863+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.166205+00:00"
   },
   "thegreyeagle.com/event/sparrow-smith-the-resonant-rogues-sweethearts-ball/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 22.21,
@@ -9740,8 +9740,8 @@
     "source_url": "https://www.thegreyeagle.com/event/sparrow-smith-the-resonant-rogues-sweethearts-ball/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.019697+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.208653+00:00"
   },
   "thegreyeagle.com/event/mitchell-ferguson-2/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 25.6,
@@ -9750,8 +9750,8 @@
     "source_url": "https://www.thegreyeagle.com/event/mitchell-ferguson-2/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.205878+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.361991+00:00"
   },
   "thegreyeagle.com/event/chris-knight-2/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 30.75,
@@ -9760,8 +9760,8 @@
     "source_url": "https://www.thegreyeagle.com/event/chris-knight-2/grey-eagle-music-hall/asheville-north-carolina/",
     "source": "GreyEagleOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:20.248610+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:53.396892+00:00"
   },
   "jambase.com/show/taste-a-tribute-to-phish-pisgah-brewing-company-taproom-stage-20270123": {
     "min": 0,
@@ -9769,18 +9769,18 @@
     "source_url": "https://www.jambase.com/show/taste-a-tribute-to-phish-pisgah-brewing-company-taproom-stage-20270123",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:26.340867+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:58.128296+00:00"
   },
   "sierranevada.com/event/dirty-logic-3": {
     "min": 50.0,
     "max": 50.0,
     "from_price": false,
     "source_url": "https://sierranevada.com/event/dirty-logic-3",
-    "source": "Structured event data",
+    "source": "SierraOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:39.821221+00:00"
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:52:00.554735+00:00"
   },
   "dice.fm/event/kx6xa9-fantasy-night-an-evening-of-wizards-fairies-dungeon-masters-2nd-jan-eulogy-asheville-tickets": {
     "min": 14.61,
@@ -10155,5 +10155,143 @@
     "detail": "Advertised event price",
     "checked_at": "2026-12-04",
     "observed_at": "2026-12-04T19:17:51.889177+00:00"
+  },
+  "thegreyeagle.com/event/carson-moore-quartet-jeff-sipe-trio/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina": {
+    "min": 16.95,
+    "max": 20.34,
+    "from_price": false,
+    "source_url": "https://www.thegreyeagle.com/event/carson-moore-quartet-jeff-sipe-trio/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
+    "source": "GreyEagleOfficial",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:51:52.811754+00:00"
+  },
+  "dice.fm/event/eko7gw-lillie-gazer-with-annalise-sophia-corinne-27th-jan-ayurprana-listening-room-asheville-tickets": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/eko7gw-lillie-gazer-with-annalise-sophia-corinne-27th-jan-ayurprana-listening-room-asheville-tickets?utm_source=jambase&_branch_match_id=1657834718734559623&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc0tzQ0N0xLSjYzTbUvLcmNL84vLUpOtc1KzE1KLE4FAOFTXio0AAAA",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:47.037579+00:00"
+  },
+  "dice.fm/event/eko7gw": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/eko7gw?utm_source=jambase&_branch_match_id=1657834718734559623&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc0tzQ0N0xLSjYzTbUvLcmNL84vLUpOtc1KzE1KLE4FAOFTXio0AAAA",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:47.063577+00:00"
+  },
+  "agzl.app.link/UbSTV65dB8b": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/UbSTV65dB8b?utm_source=jambase&_p=c11733dc9b017af9eb038ffeec",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:47.089800+00:00"
+  },
+  "link.dice.fm/A79171fbc65e": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://link.dice.fm/A79171fbc65e?utm_source=jambase",
+    "source": "Ticket provider advertised price",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:47+00:00"
+  },
+  "eventbrite.com/e/dirty-logic-a-steely-dan-tribute-tickets-2005903441190": {
+    "min": 40.38,
+    "max": 57.23,
+    "from_price": true,
+    "source_url": "https://www.eventbrite.com/e/dirty-logic-a-steely-dan-tribute-tickets-2005903441190?aff=efbevent&fbclid=IwVERDUAV-7FVleHRuA2FlbQIxMABwZG9mAWZkaWQWUTbvZvwz2zCJGpc_YTBhRWA13gp5kHNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_-FW5X6Y0JeFkxOied-NQQlKPdztSM8i5x144xELriNUWxNn-cIaa-iz3Eeg_aem_izw1sZ0Rkou-G5CkTvHwng",
+    "source": "Ticket provider advertised price",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:47+00:00"
+  },
+  "dice.fm/event/qn2o2y-kelby-clark-with-hal-lambert-mitchell-mobley-9th-mar-ayurprana-listening-room-asheville-tickets": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/qn2o2y-kelby-clark-with-hal-lambert-mitchell-mobley-9th-mar-ayurprana-listening-room-asheville-tickets?utm_source=jambase&_branch_match_id=1657834733267470610&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c81MU20SEk0STIyNLYvLcmNL84vLUpOtc1KzE1KLE4FAFDi%2B7o0AAAA",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:48.852401+00:00"
+  },
+  "dice.fm/event/qn2o2y": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/qn2o2y?utm_source=jambase&_branch_match_id=1657834733267470610&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c81MU20SEk0STIyNLYvLcmNL84vLUpOtc1KzE1KLE4FAFDi%2B7o0AAAA",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:48.878912+00:00"
+  },
+  "agzl.app.link/awggtK0eB8b": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/awggtK0eB8b?utm_source=jambase&_p=c11733dc9b017af9eb038ffeec",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:48.905159+00:00"
+  },
+  "link.dice.fm/m45a8da4b213": {
+    "min": 12.68,
+    "max": 12.68,
+    "from_price": true,
+    "includes_fees": true,
+    "source_url": "https://link.dice.fm/m45a8da4b213?utm_source=jambase",
+    "source": "Ticket provider advertised price",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:53:48+00:00"
+  },
+  "etix.com/ticket/p/60596131": {
+    "min": 22.21,
+    "max": 22.21,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/60596131/the-moth-presentsasheville-storyslam-rivalries-asheville-grey-eagle-music-hall?partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:54:51.816145+00:00"
+  },
+  "etix.com/ticket/p/35096474": {
+    "min": 22.21,
+    "max": 22.21,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/35096474/the-moth-presentsasheville-storyslam-parents-firsttimers-asheville-grey-eagle-music-hall?partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:55:24.941337+00:00"
+  },
+  "etix.com/ticket/p/45858717": {
+    "min": 63.98,
+    "max": 285.25,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/45858717/russell-dickerson-asheville-hellbender?cobrand=1161&partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-05",
+    "observed_at": "2026-12-05T18:58:03.636422+00:00"
   }
 }
