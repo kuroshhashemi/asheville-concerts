@@ -4,6 +4,21 @@ from datetime import datetime,timezone,timedelta
 from email.message import EmailMessage
 from concert_discovery.storage import connect,DATABASE_PATH,utc_now
 
+def ticket_visibility(item):
+ raw=(item.get('detail') or '').casefold()
+ if 'price extraction failed' in raw:
+  return 'Seen. Ticket availability was confirmed, but no usable price was extracted.'
+ if not item.get('checked_at'):
+  return 'No saved ticket-page check yet.'
+ if any(signal in raw for signal in (
+     'http 202', 'http 401', 'http 403', 'http 429', 'access challenge',
+     'failed while loading', 'timed out loading', 'expected ticket controls',
+     'could not connect to the price service',
+  )):
+  return 'Not reached. The collector could not see the ticket options.'
+ return 'Unconfirmed. The saved result does not show whether ticket options were visible.'
+
+
 def readable_report(problems,db_path,now):
  from zoneinfo import ZoneInfo
  from concert_discovery.prices import load,for_show,label
@@ -43,6 +58,15 @@ def readable_report(problems,db_path,now):
    try:due=not retry or datetime.fromisoformat(retry.replace('Z','+00:00'))<=now
    except (ValueError,TypeError):due=True
    lines.extend([heading,'Check: '+fields.get(item['field'],item['field'].replace('_',' ').capitalize()),'Problem: '+reason])
+   if item['field']=='tickets':
+    if 'expected ticket controls' in raw or 'price extraction failed' in raw or 'returned a page' in raw:
+     page='Loaded or returned.'
+    elif any(code in raw for code in ('http 202','http 401','http 403','http 429','access challenge','failed while loading','timed out loading')):
+     page='Event page access failed or was blocked.'
+    else:
+     page='Unconfirmed.' if item.get('checked_at') else 'No saved check.'
+    lines.append('Page access: '+page)
+    lines.append('Ticket options: '+ticket_visibility(item))
    if show and item['field']=='tickets':
     price=for_show(show,prices)
     lines.append('Saved price: '+(label(price)+' (retained; refresh unsuccessful)' if price else 'None yet'))
