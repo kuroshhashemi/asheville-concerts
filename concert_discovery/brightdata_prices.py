@@ -19,7 +19,7 @@ def reserve(db_path):
         c.execute('INSERT INTO brightdata_attempts VALUES(?)',(utc_now(),))
     return True
 
-def refresh(db_path=DATABASE_PATH,limit=6,shows=None,workers=1,priority_ids=None):
+def refresh(db_path=DATABASE_PATH,limit=10,shows=None,workers=1,priority_ids=None):
     key=secret('BRIGHTDATA_API_KEY');zone=secret('BRIGHTDATA_UNLOCKER_ZONE')
     result={'brightdata_requests':0,'brightdata_prices_saved':0,'brightdata_failed':0}
     if not key or not zone:return {**result,'brightdata_state':'not_configured'}
@@ -36,15 +36,18 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,workers=1,priority_ids=None
             event_key=normalize_price_key(row['url_key'])
             attempts[event_key]=max(attempts.get(event_key,''),row['checked_at'])
         recent={key for key,checked in attempts.items() if checked>=cutoff}
-    jobs=[]
+    first_checks=[]
+    retries=[]
     for show in sorted(shows,key=lambda s:(attempts.get(url_key(s.get('ticket_url')),''),s['show_id'] not in priority_ids if priority_ids else False,for_show(s,prices) is not None,not bool(s.get('just_announced')),s.get('performance_start',''))):
         if show.get('sold_out') or show.get('on_sale_label'):continue
         url=show.get('ticket_url') or '';parsed=urlsplit(url);host=(parsed.hostname or '').removeprefix('www.');identity=url_key(url)
         if parsed.scheme!='https' or host not in HOSTS or identity in seen or identity in recent:continue
         existing=for_show(show,prices)
         if existing and existing.get('observed_at',existing.get('checked_at',''))>=cutoff:continue
-        seen.add(identity);jobs.append((url,identity))
-        if len(jobs)>=limit:break
+        seen.add(identity)
+        (retries if identity in attempts else first_checks).append((url,identity))
+    from itertools import zip_longest
+    jobs=[job for pair in zip_longest(retries,first_checks) for job in pair if job is not None][:limit]
     if limit<=0:return result
     def fetch(job):
         url,identity=job

@@ -36,6 +36,10 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
             event_key=normalize_price_key(row['url_key'])
             attempts[event_key]=max(attempts.get(event_key,''),row['checked_at'])
         recent={key for key,checked in attempts.items() if checked>=cutoff}
+        # Give other events a turn instead of spending both fallbacks on one link.
+        if c.execute("SELECT 1 FROM sqlite_master WHERE name='brightdata_price_checks'").fetchone():
+            recent.update(normalize_price_key(row[0]) for row in c.execute(
+                'SELECT url_key FROM brightdata_price_checks WHERE checked_at>=?',(cutoff,)))
         # A failed event URL is not evidence that every event on this host is blocked.
     with sync_playwright() as p:
         chrome=Path('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
