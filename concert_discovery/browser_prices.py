@@ -1,4 +1,6 @@
 """Small ordinary Chromium fallback; no stealth, proxies, seat holds or purchases."""
+from collections import Counter
+from contextlib import ExitStack
 from datetime import datetime,timezone,timedelta
 from urllib.parse import urlsplit
 from concert_discovery.storage import connect,DATABASE_PATH,utc_now
@@ -27,7 +29,9 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
     remote=bool(username and password) and backend!="ordinary"
     if backend=="remote" and not remote:return {"rendered_price_state":"not_configured"}
     table='cloud_rendered_price_checks' if remote else 'rendered_price_checks'
-    blocked=set();seen=set();result={'rendered_price_pages':0,'rendered_prices_saved':0}
+    refused=set();navigation_failures=Counter();seen=set()
+    result={'rendered_price_pages':0,'rendered_prices_saved':0,'rendered_providers_refused':[],
+            'rendered_providers_navigation_failed':[]}
     with connect(db_path) as c:
         c.execute('CREATE TABLE IF NOT EXISTS '+table+'(url_key TEXT PRIMARY KEY,checked_at TEXT,status TEXT)')
         ensure_detail_column(c, table)
@@ -40,34 +44,61 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
         if c.execute("SELECT 1 FROM sqlite_master WHERE name='brightdata_price_checks'").fetchone():
             recent.update(normalize_price_key(row[0]) for row in c.execute(
                 'SELECT url_key FROM brightdata_price_checks WHERE checked_at>=?',(cutoff,)))
-        # A failed event URL is not evidence that every event on this host is blocked.
+    candidates=[]
+    for show in sorted(shows,key=lambda s:(attempts.get(url_key(s.get('ticket_url')),''),s['show_id'] not in priority_ids if priority_ids else False,not bool(s.get('just_announced')),s['performance_start'])):
+        url=show.get('ticket_url') or ''
+        parsed=urlsplit(url)
+        host=(parsed.hostname or '').removeprefix('www.')
+        key=url_key(url)
+        if parsed.scheme!='https' or host not in hosts or key in seen or key in recent or for_show(show,prices) or show.get('sold_out') or show.get('on_sale_label'):continue
+        seen.add(key)
+        candidates.append((show,url,host,key))
+    if limit<=0 or not candidates:return result
+
     with sync_playwright() as p:
         chrome=Path('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
-        if remote:
-            from urllib.parse import quote
-            from concert_discovery.brightdata_prices import reserve
-            if not reserve(db_path):return {'rendered_price_state':'budget_reached'}
-            try:
-                browser=p.chromium.connect_over_cdp('wss://'+quote(username,safe='')+':'+quote(password,safe='')+'@brd.superproxy.io:9222')
-            except Exception:
-                # Playwright exceptions include the authenticated URL. Never propagate it.
-                return {'rendered_price_state':'browser_connection_unavailable'}
-        else:browser=p.chromium.launch(headless=True,**({'executable_path':str(chrome)} if chrome.exists() else {}))
-        page=browser.new_page()
-        page.route('**/*',lambda route:route.abort() if route.request.resource_type in ('image','media','font') else route.continue_())
+        session=ExitStack()
+        page=None
+        session_host=None
         try:
-            for show in sorted(shows,key=lambda s:(attempts.get(url_key(s.get('ticket_url')),''),s['show_id'] not in priority_ids if priority_ids else False,not bool(s.get('just_announced')),s['performance_start'])):
-                url=show.get('ticket_url') or '';host=(urlsplit(url).hostname or '').removeprefix('www.');key=url_key(url)
-                if urlsplit(url).scheme!='https' or host not in hosts or key in seen or key in recent or for_show(show,prices) or show.get('sold_out') or show.get('on_sale_label'):continue
+            for show,url,host,key in candidates:
                 if result['rendered_price_pages']>=limit:break
-                seen.add(key);result['rendered_price_pages']+=1;outcome='unavailable'
+                if host in refused or navigation_failures[host]>=2:continue
+                if page is None or (remote and host!=session_host):
+                    session.close()
+                    if remote:
+                        from urllib.parse import quote
+                        from concert_discovery.brightdata_prices import reserve
+                        if not reserve(db_path):
+                            result['rendered_price_state']='budget_reached'
+                            break
+                        try:
+                            # Bright Data permits one domain per hosted session.
+                            browser=p.chromium.connect_over_cdp('wss://'+quote(username,safe='')+':'+quote(password,safe='')+'@brd.superproxy.io:9222',timeout=30000)
+                        except Exception:
+                            # Playwright errors may include the authenticated URL.
+                            result['rendered_price_state']='browser_connection_unavailable'
+                            break
+                    else:
+                        browser=p.chromium.launch(headless=True,**({'executable_path':str(chrome)} if chrome.exists() else {}))
+                    session.callback(browser.close)
+                    page=browser.new_page()
+                    page.route('**/*',lambda route:route.abort() if route.request.resource_type in ('image','media','font') else route.continue_())
+                    session_host=host
+                result['rendered_price_pages']+=1;outcome='unavailable'
                 final_url=url;brevard_price=None;replacement_pending=False
                 stage='navigation';http_status=None;detail=''
                 try:
                     response=page.goto(url,wait_until='domcontentloaded',timeout=90000 if remote else 15000)
                     http_status=response.status if response else None
                     if http_status and http_status>=400:
+                        response_host=(urlsplit(page.url).hostname or '').removeprefix('www.')
+                        if http_status in (401,403,429) and response_host==host:
+                            # Respect an explicit refusal for the rest of this browser run.
+                            # The next daily run can check again.
+                            refused.add(host)
                         raise RuntimeError('Ticket page HTTP error')
+                    navigation_failures.pop(host,None)
                     stage='controls'
                     final_url=page.url
                     host=(urlsplit(final_url).hostname or '').removeprefix('www.')
@@ -125,6 +156,8 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                             detail=browser_failure(http_status,markup,stage,False)
                             outcome='blocked' if 'challenge' in detail else 'unavailable'
                 except Exception as error:
+                    if stage=='navigation' and http_status is None:
+                        navigation_failures[host]+=1
                     if replacement_pending:
                         with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+'(url_key,checked_at,status,detail) VALUES(?,?,?,?)',(key,utc_now(),'replacement_identity_unverified','Alternate ticket page could not be verified'))
                         continue
@@ -147,7 +180,12 @@ def refresh(db_path=DATABASE_PATH,limit=6,shows=None,backend="auto",priority_ids
                         result['rendered_prices_saved']+=1;outcome='priced'
                     else:
                         outcome=condition or status or 'blocked'
-                        detail=browser_failure(http_status,markup,stage,isinstance(error,BrowserTimeout))
+                        if remote and 'navigate_domains_limit' in str(error):
+                            detail='Hosted browser reached its one-domain session limit.'
+                        else:
+                            detail=browser_failure(http_status,markup,stage,isinstance(error,BrowserTimeout))
                 with connect(db_path) as c:c.execute('INSERT OR REPLACE INTO '+table+'(url_key,checked_at,status,detail) VALUES(?,?,?,?)',(key,utc_now(),outcome,detail))
-        finally:browser.close()
+        finally:session.close()
+    result['rendered_providers_refused']=sorted(refused)
+    result['rendered_providers_navigation_failed']=sorted(host for host,count in navigation_failures.items() if count>=2)
     return result
