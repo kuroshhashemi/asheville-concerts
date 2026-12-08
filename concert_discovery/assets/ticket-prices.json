@@ -2845,8 +2845,8 @@
     "source_url": "https://sierranevada.com/event/somewhat-petty",
     "source": "SierraOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:22.783650+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:41.551138+00:00"
   },
   "tixr.com/groups/revivalavl/events/brigitte-calls-me-baby-irreversible-tour-198119": {
     "min": 32.57,
@@ -4177,50 +4177,50 @@
     "max": 20.0,
     "from_price": false,
     "source_url": "https://www.tixr.com/groups/revivalavl/events/boy-golden-good-goddamn-another-tour-205289?utm_campaign=jambase&utm_source=jambase",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T02:19:24+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:30.543212+00:00"
   },
   "etix.com/ticket/p/75510304": {
     "min": 48.12,
     "max": 161.8,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/75510304/glove-special-sauce-asheville-the-orange-peel?cobrand=1161&partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T02:20:13+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:06:25.620859+00:00"
   },
   "etix.com/ticket/p/41451874": {
     "min": 43.52,
     "max": 200.18,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/41451874/braxton-keith-asheville-the-orange-peel?cobrand=1161&partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T02:20:13+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:07:21.459364+00:00"
   },
   "etix.com/ticket/p/89064349": {
     "min": 27.92,
     "max": 40.42,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/89064349/zoso-the-ultimate-led-zeppelin-experience-asheville-the-orange-peel?cobrand=1161&partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T02:20:54+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:08:30.937340+00:00"
   },
   "etix.com/ticket/p/70600519": {
     "min": 27.92,
     "max": 27.92,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/70600519/the-broken-hearts-asheville-the-orange-peel?cobrand=1161&partner_id=100",
-    "source": "Cached ticket provider",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-10-14",
-    "observed_at": "2026-10-14T02:20:54+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:09:53.224346+00:00"
   },
   "etix.com/ticket/p/33409218": {
     "min": 45.85,
@@ -5061,8 +5061,8 @@
     "source_url": "https://www.jambase.com/show/kendall-street-company-oskar-blues-brewery-20261212",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:18.090160+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:37.371098+00:00"
   },
   "jambase.com/band/brian-felix-organ-trio": {
     "min": 0,
@@ -5512,8 +5512,8 @@
     "source_url": "https://www.jambase.com/show/dangermuffin-oskar-blues-brewery-20261231",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:19.046874+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:38.202807+00:00"
   },
   "jambase.com/band/dangermuffin": {
     "min": 0,
@@ -7116,47 +7116,47 @@
     "observed_at": "2026-12-06T20:34:12.861139+00:00"
   },
   "dice.fm/event/pyxb78-gimme-gimme-disco-11th-dec-eulogy-asheville-tickets": {
-    "min": 22.82,
-    "max": 22.82,
+    "min": 25.1,
+    "max": 25.1,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/pyxb78-gimme-gimme-disco-11th-dec-eulogy-asheville-tickets?_branch_match_id=1658222665315630389&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
+    "source_url": "https://dice.fm/event/pyxb78-gimme-gimme-disco-11th-dec-eulogy-asheville-tickets?_branch_match_id=1658682983011775477&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:35:19.118951+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:04:26.995862+00:00"
   },
   "dice.fm/event/pyxb78": {
-    "min": 22.82,
-    "max": 22.82,
+    "min": 25.1,
+    "max": 25.1,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/pyxb78?_branch_match_id=1658222665315630389&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
+    "source_url": "https://dice.fm/event/pyxb78?_branch_match_id=1658682983011775477&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q9JNDY0SjI3SzVNNAMAgGYkLiEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:35:19.151981+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:04:27.022064+00:00"
   },
   "agzl.app.link/hUt5Xv0zq7b": {
-    "min": 22.82,
-    "max": 22.82,
+    "min": 25.1,
+    "max": 25.1,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://agzl.app.link/hUt5Xv0zq7b?_p=c11335dc9a0360eee31d8ce3eab7bd",
+    "source_url": "https://agzl.app.link/hUt5Xv0zq7b?_p=c21429c6981c66f2e00387fb",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:35:19.185480+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:04:27.051081+00:00"
   },
   "link.dice.fm/Ta312b76e5a6": {
-    "min": 22.82,
-    "max": 22.82,
+    "min": 25.1,
+    "max": 25.1,
     "from_price": true,
     "source_url": "https://link.dice.fm/Ta312b76e5a6",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:35:19.208257+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:04:27.069737+00:00"
   },
   "etix.com/ticket/p/74661543": {
     "min": 7.9,
@@ -8044,8 +8044,8 @@
     "source_url": "https://sierranevada.com/event/north-mississippi-allstars-4",
     "source": "SierraOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:22.756659+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:41.529280+00:00"
   },
   "dice.fm/event/lqa8ww-wild-pink-w-why-bonnie-3rd-mar-static-age-records-asheville-tickets": {
     "min": 24.25,
@@ -9663,33 +9663,33 @@
     "max": 22.82,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/aab8l2-love-in-the-club-2000s-rb-hip-hop-dance-party-30th-jan-eulogy-asheville-tickets?_branch_match_id=1656585283609188322&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc1MLc0NE82s7RMtAQAaBiZwiEAAAA%3D",
+    "source_url": "https://dice.fm/event/aab8l2-love-in-the-club-2000s-rb-hip-hop-dance-party-30th-jan-eulogy-asheville-tickets?_branch_match_id=1658682863251121862&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc1MLc0NE82s7RMtAQAaBiZwiEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-02",
-    "observed_at": "2026-12-02T08:08:56.335493+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:58.463169+00:00"
   },
   "dice.fm/event/aab8l2": {
     "min": 22.82,
     "max": 22.82,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/aab8l2?_branch_match_id=1656585283609188322&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc1MLc0NE82s7RMtAQAaBiZwiEAAAA%3D",
+    "source_url": "https://dice.fm/event/aab8l2?_branch_match_id=1658682863251121862&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Xc1MLc0NE82s7RMtAQAaBiZwiEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-02",
-    "observed_at": "2026-12-02T08:08:56.353451+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:58.488608+00:00"
   },
   "agzl.app.link/fw5qB1BWs8b": {
     "min": 22.82,
     "max": 22.82,
     "from_price": true,
     "includes_fees": true,
-    "source_url": "https://agzl.app.link/fw5qB1BWs8b?_p=c30a33c3860065f0fc1c8cfc",
+    "source_url": "https://agzl.app.link/fw5qB1BWs8b?_p=c21429c6981c66f2e00387fb",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-02",
-    "observed_at": "2026-12-02T08:08:56.370888+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:58.514296+00:00"
   },
   "link.dice.fm/E07917c699a9": {
     "min": 22.82,
@@ -9709,8 +9709,8 @@
     "source_url": "https://theorangepeel.net/event/holly-jolly-night-market/the-orange-peel/asheville-north-carolina/",
     "source": "OrangePeelOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:23.316212+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:42.021052+00:00"
   },
   "thegreyeagle.com/event/sold-out-20th-annual-holiday-liquor-dance-party-ft-dj-marley-carroll/grey-eagle-music-hall/asheville-north-carolina": {
     "min": 29.75,
@@ -9768,8 +9768,8 @@
     "source_url": "https://www.jambase.com/show/taste-a-tribute-to-phish-pisgah-brewing-company-taproom-stage-20270123",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:19.711046+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:38.776382+00:00"
   },
   "sierranevada.com/event/dirty-logic-3": {
     "min": 50.0,
@@ -9778,8 +9778,8 @@
     "source_url": "https://sierranevada.com/event/dirty-logic-3",
     "source": "SierraOfficial",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-06",
-    "observed_at": "2026-12-06T20:34:22.809571+00:00"
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:41.571620+00:00"
   },
   "dice.fm/event/kx6xa9-fantasy-night-an-evening-of-wizards-fairies-dungeon-masters-2nd-jan-eulogy-asheville-tickets": {
     "min": 14.61,
@@ -10302,5 +10302,166 @@
     "detail": "Advertised event price",
     "checked_at": "2026-12-06",
     "observed_at": "2026-12-06T18:52:54.532034+00:00"
+  },
+  "dice.fm/event/69dp63-nick-brew-album-release-18th-feb-eulogy-asheville-tickets": {
+    "min": 22.0,
+    "max": 22.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/69dp63-nick-brew-album-release-18th-feb-eulogy-asheville-tickets?_branch_match_id=1658682868440244680&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fdPTDNNNUqzTDRNSgEA1ZjhSSEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:59.660202+00:00"
+  },
+  "dice.fm/event/69dp63": {
+    "min": 22.0,
+    "max": 22.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/69dp63?_branch_match_id=1658682868440244680&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fdPTDNNNUqzTDRNSgEA1ZjhSSEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:59.687033+00:00"
+  },
+  "agzl.app.link/wditBSmfG8b": {
+    "min": 22.0,
+    "max": 22.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/wditBSmfG8b?_p=c21429c6981c66f2e00387fb",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:59.712820+00:00"
+  },
+  "link.dice.fm/Oaf5e2f9a5bd": {
+    "min": 22.0,
+    "max": 22.0,
+    "from_price": true,
+    "source_url": "https://link.dice.fm/Oaf5e2f9a5bd",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:03:59.730792+00:00"
+  },
+  "dice.fm/event/2ow96o-asheville-square-dance-party-8th-jan-eulogy-asheville-tickets": {
+    "min": 15.0,
+    "max": 15.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/2ow96o-asheville-square-dance-party-8th-jan-eulogy-asheville-tickets?_branch_match_id=1658683137135095028&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81TrU0M0hLSzE0MAAAef42oCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:03.955902+00:00"
+  },
+  "dice.fm/event/2ow96o": {
+    "min": 15.0,
+    "max": 15.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/2ow96o?_branch_match_id=1658683137135095028&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1Q81TrU0M0hLSzE0MAAAef42oCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:03.980752+00:00"
+  },
+  "agzl.app.link/DZB8wVfWE8b": {
+    "min": 15.0,
+    "max": 15.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/DZB8wVfWE8b?_p=c21429c6981c66f2e00387fb",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:04.006312+00:00"
+  },
+  "link.dice.fm/U3e960ffd100": {
+    "min": 15.0,
+    "max": 15.0,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://link.dice.fm/U3e960ffd100",
+    "source": "Ticket provider advertised price",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:04+00:00"
+  },
+  "dice.fm/event/nyvyl3-swervedriver-raise-at-35-10th-mar-eulogy-asheville-tickets": {
+    "min": 33.34,
+    "max": 33.34,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/nyvyl3-swervedriver-raise-at-35-10th-mar-eulogy-asheville-tickets?_branch_match_id=1658683143192956292&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc1TzZKMUpJtky1TAUAq3wVCCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:05.319581+00:00"
+  },
+  "dice.fm/event/nyvyl3": {
+    "min": 33.34,
+    "max": 33.34,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/nyvyl3?_branch_match_id=1658683143192956292&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1fc1TzZKMUpJtky1TAUAq3wVCCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:05.370043+00:00"
+  },
+  "agzl.app.link/LpPQNMhPx8b": {
+    "min": 33.34,
+    "max": 33.34,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/LpPQNMhPx8b?_p=c21429c6981c66f2e00387fb",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:05.395811+00:00"
+  },
+  "link.dice.fm/M7c2d2dc9e9e": {
+    "min": 33.34,
+    "max": 33.34,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://link.dice.fm/M7c2d2dc9e9e",
+    "source": "Ticket provider advertised price",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:05:05+00:00"
+  },
+  "etix.com/ticket/p/92549644": {
+    "min": 11.3,
+    "max": 11.3,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/92549644/big-blue-wderian-blane-asheville-grey-eagle-music-hall-special-events?partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:06:50.473910+00:00"
+  },
+  "etix.com/ticket/p/94270408": {
+    "min": 11.3,
+    "max": 11.3,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/94270408/tom-fenton-the-rhythmic-revolution-fake-id-asheville-grey-eagle-music-hall-special-events?partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:07:46.641471+00:00"
+  },
+  "etix.com/ticket/p/81724640": {
+    "min": 18.45,
+    "max": 18.45,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/81724640/coverfest-vibenefit-concert-for-asheville-middle-school-asheville-grey-eagle-music-hall?partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-08",
+    "observed_at": "2026-12-08T03:10:21.453809+00:00"
   }
 }
