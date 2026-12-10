@@ -1,22 +1,40 @@
 {
-  "refreshed_at": "2026-12-08T22:07:26+00:00",
+  "refreshed_at": "2026-12-10T01:10:12+00:00",
   "pipeline_completed": true,
   "enrichment_completed": true,
   "collection_usable": true,
-  "source_records": 713,
+  "source_records": 433,
   "warnings": [
+    "OrangePeelOfficial: Unparsed calendar card; retirement disabled",
+    "MusicHallOfficial: Unparsed calendar card; retirement disabled",
+    "GreyEagleOfficial: Unparsed calendar card; retirement disabled",
     "SongkickPublic: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/86726-us-mills-river",
     "SongkickOrange: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/289-orange-peel/calendar",
     "SongkickGrey: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/39035-grey-eagle/calendar",
     "SongkickAMH: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/107138-asheville-music-hall/calendar",
     "SongkickEulogy: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/4519500-eulogy/calendar",
     "Sierra admission labels unavailable; existing prices retained.",
-    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" data-cya11y-org-font-size=\"16\" title=\"Isaac Hadden x New Dawn Starkestra\" href=\"https://www.thegreyeagle.com/event/isaac-hadden-x-new-dawn-starkestra/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
+    "MusicHallOfficial browser calendar unavailable: Unparsed calendar card; retirement disabled",
+    "OrangePeelOfficial browser calendar unavailable: Unparsed calendar card; retirement disabled",
+    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" title=\"A BeLoved Holiday\" data-cya11y-org-font-size=\"16\" href=\"https://www.thegreyeagle.com/event/a-beloved-holiday/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
     "Third Room ticket links unavailable; saved destinations retained.",
-    "Spotify concert feed not enabled: separate CheckLeaked provider key missing."
+    "Spotify concert feed not enabled: separate CheckLeaked provider key missing.",
+    "asheville-music-hall: No complete calendar snapshot; cached listings retained",
+    "one-stop: No complete calendar snapshot; cached listings retained",
+    "orange-peel: No complete calendar snapshot; cached listings retained",
+    "hellbender: No complete calendar snapshot; cached listings retained",
+    "grey-eagle: No complete calendar snapshot; cached listings retained"
   ],
-  "duplicates_consolidated": [],
-  "run_id": "3aa948f5-ea74-42b5-89fd-d30278c7d9d8",
+  "duplicates_consolidated": [
+    {
+      "keep": 44750,
+      "removed": 37006,
+      "title": "Granola Funk Express \u2013 30yr Anniversary w/ Josh Blake\u2019s Acoustic Band + Friends",
+      "date": "2027-02-07",
+      "reason": "reversible duplicate alias"
+    }
+  ],
+  "run_id": "24f3d376-12c4-4332-9537-c22aae0a10a0",
   "show_validation_issues": [
     {
       "show_id": 28265,
@@ -119,30 +137,29 @@
       ]
     }
   ],
-  "new_shows_for_enrichment": 19,
+  "new_shows_for_enrichment": 11,
   "venue_icon_requests": 0,
   "matching_attempted": 25,
-  "matching_matched": 14,
-  "matching_ambiguous": 11,
+  "matching_matched": 19,
+  "matching_ambiguous": 6,
   "matching_blocked": 0,
-  "matching_pending": 0,
-  "source_candidates_found": 0,
+  "matching_pending": 8,
+  "source_candidates_found": 6,
   "page_requests": 40,
-  "artist_page_cache_hits": 48,
+  "artist_page_cache_hits": 10,
   "attempted": 40,
-  "metrics_saved": 40,
-  "history_requests": 14,
+  "metrics_saved": 39,
+  "history_requests": 20,
   "history_queued": 0,
   "history_provider_status": "available",
   "history_stop_reason": null,
-  "price_page_requests": 19,
-  "price_pages_checked": 8,
-  "price_pages_priced": 4,
+  "price_page_requests": 12,
+  "price_pages_checked": 4,
+  "price_pages_priced": 1,
   "price_providers_blocked": [
-    "etix.com",
-    "tixr.com"
+    "etix.com"
   ],
-  "price_page_cache_hits": 3,
+  "price_page_cache_hits": 0,
   "ticketmaster_price_events_checked": 3,
   "ticketmaster_prices_saved": 0,
   "ticketmaster_price_failures": 3,
@@ -152,23 +169,24 @@
     "WebSocketBadStatusException HTTP 403"
   ],
   "brightdata_requests": 10,
-  "brightdata_prices_saved": 7,
-  "brightdata_failed": 3,
-  "rendered_price_pages": 2,
-  "rendered_prices_saved": 0,
+  "brightdata_prices_saved": 6,
+  "brightdata_failed": 4,
+  "rendered_price_pages": 5,
+  "rendered_prices_saved": 1,
   "rendered_providers_refused": [
     "etix.com",
-    "ticketmaster.com"
+    "ticketmaster.com",
+    "tixr.com"
   ],
   "rendered_providers_navigation_failed": [],
   "metadata_outcomes": {
-    "complete": 2435,
-    "unavailable": 311,
-    "unresolved": 103,
-    "waiting_for_identity": 306,
-    "pending": 3,
-    "blocked": 31,
-    "not_applicable": 1
+    "complete": 2548,
+    "pending": 16,
+    "waiting_for_identity": 339,
+    "unavailable": 347,
+    "unresolved": 106,
+    "not_applicable": 1,
+    "blocked": 32
   },
-  "operations_alert": "unchanged_or_throttled"
+  "operations_alert": "sent_to_owner"
 }
