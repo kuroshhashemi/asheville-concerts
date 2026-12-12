@@ -4,7 +4,7 @@ Codex and Gemini follow the same process. Start each task from the relevant repo
 
 ## Setup and tests
 
-Collector, catalog publishing, and digest are in this repository. The Flask/Vercel web code currently lives in the local `soundcheck-web` Git repository. A shared GitHub remote for the web code is pending an owner decision on repository visibility. Until then either agent on this Mac can branch from that local repository and hand off by branch name. Use the latest committed source, and preserve any active work in the original checkout.
+Collector, catalog publishing, and digest are in this repository. The Flask/Vercel web code lives in the private [asheville-soundcheck-web repository](https://github.com/kuroshhashemi/asheville-soundcheck-web). Clone it with an authorized GitHub account and use a topic branch there for frontend changes. Use the same PR and review process in both repositories. Vercel releases currently follow the CLI steps below. Confirm the existing team's Git integration settings before switching to automatic Git deployments.
 
 ```sh
 git clone https://github.com/kuroshhashemi/asheville-concerts.git
