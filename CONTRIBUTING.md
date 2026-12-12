@@ -4,7 +4,7 @@ Codex and Gemini follow the same process. Start each task from the relevant repo
 
 ## Setup and tests
 
-Collector, catalog publishing, and digest are in this repository. The Flask/Vercel web code lives in the private [asheville-soundcheck-web repository](https://github.com/kuroshhashemi/asheville-soundcheck-web). Clone it with an authorized GitHub account and use a topic branch there for frontend changes. Use the same PR and review process in both repositories. Vercel releases currently follow the CLI steps below. Confirm the existing team's Git integration settings before switching to automatic Git deployments.
+Collector, catalog publishing, and digest are in this repository. The Flask/Vercel web code lives in the private [asheville-soundcheck-web repository](https://github.com/kuroshhashemi/asheville-soundcheck-web). Clone it with an authorized GitHub account and use a topic branch there for frontend changes. Use the same PR and review process in both repositories. The private repo is connected to the existing Vercel project, and automatic branch previews have been verified. Production release automation has not been tested. Follow the approval steps below for production.
 
 ```sh
 git clone https://github.com/kuroshhashemi/asheville-concerts.git
@@ -21,13 +21,13 @@ For web changes use the same environment setup from the web project's root, usin
 ## Preview
 
 - Collector: inspect test output and validate the proposed catalog on a disposable local copy. Use the Weekly new-show email workflow's explicit `preview` mode only when a hosted digest preview is needed. The Refresh concerts and Refresh web preview source workflows can publish to shared live storage. Treat them as production operations.
-- Web: link the checked-out web project to the existing Vercel project with the authorized account, then run `vercel deploy` from the web root. Verify the preview URL, browse and filter the catalog, and exercise the changed feature. Confirm before testing workflows that write account data, refresh live sources, or send mail. Preview auth may require an approved OAuth callback and separately configured Preview environment variables. Record which paths were actually tested.
+- Web: push the topic branch to the private web repo. Vercel builds the preview from that commit. For a manual preview, run `vercel deploy` from the web root linked to the existing Vercel project. Verify the preview URL, browse and filter the catalog, and exercise the changed feature. Confirm before testing workflows that write account data, refresh live sources, or send mail. Preview auth may require an approved OAuth callback and separately configured Preview environment variables. Record which paths were actually tested.
 
 ## Release
 
 - Obtain approval for production changes. Record the approved Git SHA and the last known-good production deployment URL before release.
 - Collector: merge the reviewed PR to `main`. To verify immediately, manually run **Refresh concerts** from `main`. The manual refresh skips the weekly digest. Check the collection, catalog publishing, and shared storage steps, then confirm the public app can read the fresh catalog. For provider changes report successful observations separately from HTTP refusals or other failures.
-- Web: deploy the reviewed commit with `vercel deploy --prod` from the web root while linked to the existing Vercel project. Verify the production URL and affected functionality. Record the deployment URL and SHA in the PR or handoff. When the web repo is connected to GitHub, verify Vercel's production branch and auto-deploy settings before relying on merges to release.
+- Web: deploy the reviewed commit with `vercel deploy --prod` from the web root while linked to the existing Vercel project. Verify the production URL and affected functionality. Record the deployment URL and SHA in the PR or handoff. Check the Vercel production branch and auto-deploy settings before merging. A merge to the configured production branch can itself release the change, so obtain production approval before merging and verify the resulting deployment before considering a manual deploy.
 
 ## Rollback
 
