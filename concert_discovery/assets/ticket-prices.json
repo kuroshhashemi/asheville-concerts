@@ -5514,8 +5514,8 @@
     "source_url": "https://www.jambase.com/show/dangermuffin-oskar-blues-brewery-20261231",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-14",
-    "observed_at": "2026-12-14T02:02:29.580236+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:41.420506+00:00"
   },
   "jambase.com/band/dangermuffin": {
     "min": 0,
@@ -7742,14 +7742,14 @@
     "observed_at": "2026-11-10T18:03:35.660762+00:00"
   },
   "etix.com/ticket/p/43474734": {
-    "min": 23.0,
-    "max": 23.0,
-    "from_price": false,
+    "min": 31.01,
+    "max": 31.01,
+    "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/43474734/cosmic-charlie-asheville-the-orange-peel?cobrand=1161&partner_id=100",
     "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-05",
-    "observed_at": "2026-11-05T18:11:46.624624+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:52:32.878522+00:00"
   },
   "etix.com/ticket/p/90671856": {
     "min": 21.4,
@@ -7808,8 +7808,8 @@
     "source_url": "https://www.etix.com/ticket/p/59187711/panchiko-asheville-the-orange-peel?cobrand=1161&partner_id=100",
     "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-06",
-    "observed_at": "2026-11-06T17:39:12.509438+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:53:59.425930+00:00"
   },
   "etix.com/ticket/p/72878260": {
     "min": 13.57,
@@ -7828,8 +7828,8 @@
     "source_url": "https://www.etix.com/ticket/p/89977639/coyote-rodeo-brevard-185-king-street?partner_id=100",
     "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-08",
-    "observed_at": "2026-11-08T16:48:17.748946+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:55:26.213882+00:00"
   },
   "etix.com/ticket/p/36868514": {
     "min": 7.9,
@@ -7853,13 +7853,13 @@
   },
   "etix.com/ticket/p/59160904": {
     "min": 60.13,
-    "max": 111.62,
+    "max": 91.03,
     "includes_fees": true,
     "source_url": "https://www.etix.com/ticket/p/59160904/hermanos-guti%C3%A9rrez-asheville-hellbender-by-the-orange-peel?cobrand=1161&partner_id=100",
     "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-08",
-    "observed_at": "2026-11-08T16:51:10.426993+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:56:15.809797+00:00"
   },
   "dice.fm/event/2ol2g7-the-body-cel-genesis-24th-feb-eulogy-asheville-tickets": {
     "min": 25.35,
@@ -8833,44 +8833,43 @@
     "max": 31.96,
     "from_price": false,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/vvp8l7-dogs-in-a-pile-night-1-1st-apr-eulogy-asheville-tickets?_branch_match_id=1651317679968093389&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B3SEozMjSzSDM2NgcAEJRqhyEAAAA%3D",
+    "source_url": "https://dice.fm/event/vvp8l7-dogs-in-a-pile-night-1-1st-apr-eulogy-asheville-tickets?_branch_match_id=1661608632801100735&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B3SEozMjSzSDM2NgcAEJRqhyEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-17",
-    "observed_at": "2026-11-17T19:17:22.180643+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:56.538194+00:00"
   },
   "dice.fm/event/vvp8l7": {
     "min": 31.96,
     "max": 31.96,
     "from_price": false,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/vvp8l7?_branch_match_id=1651317679968093389&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B3SEozMjSzSDM2NgcAEJRqhyEAAAA%3D",
+    "source_url": "https://dice.fm/event/vvp8l7?_branch_match_id=1661608632801100735&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c%2B3SEozMjSzSDM2NgcAEJRqhyEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-17",
-    "observed_at": "2026-11-17T19:17:22.202249+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:56.561457+00:00"
   },
   "agzl.app.link/wNscshvsN7b": {
     "min": 31.96,
     "max": 31.96,
     "from_price": false,
     "includes_fees": true,
-    "source_url": "https://agzl.app.link/wNscshvsN7b?_p=c21429c39e0a7af9e1038ff9ec",
+    "source_url": "https://agzl.app.link/wNscshvsN7b?_p=c30a33c0860361f7fc1e8f",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-17",
-    "observed_at": "2026-11-17T19:17:22.223727+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:56.584037+00:00"
   },
   "link.dice.fm/o8bf2168f337": {
     "min": 31.96,
     "max": 31.96,
-    "from_price": false,
-    "includes_fees": true,
+    "from_price": true,
     "source_url": "https://link.dice.fm/o8bf2168f337",
-    "source": "Ticket provider advertised price",
+    "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-11-17",
-    "observed_at": "2026-11-17T19:17:22+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:56.599932+00:00"
   },
   "dice.fm/event/ok239r-dogs-in-a-pile-night-2-15th-apr-eulogy-asheville-tickets": {
     "min": 31.96,
@@ -9769,8 +9768,8 @@
     "source_url": "https://www.jambase.com/show/taste-a-tribute-to-phish-pisgah-brewing-company-taproom-stage-20270123",
     "source": "JamBase",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-14",
-    "observed_at": "2026-12-14T02:02:30.250790+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:41.951307+00:00"
   },
   "sierranevada.com/event/dirty-logic-3": {
     "min": 50.0,
@@ -9916,33 +9915,33 @@
     "max": 27.55,
     "from_price": false,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/yy2qlx-extermination-dismemberment-w-organectomy-vomit-forth-necroticgorebeast-24th-mar-eulogy-asheville-tickets?_branch_match_id=1657477850763473057&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9KM0kzSDNOsUw1MAYAwixhWSEAAAA%3D",
+    "source_url": "https://dice.fm/event/yy2qlx-extermination-dismemberment-w-organectomy-vomit-forth-necroticgorebeast-24th-mar-eulogy-asheville-tickets?_branch_match_id=1661608626520396538&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9KM0kzSDNOsUw1MAYAwixhWSEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:41.132623+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:55.025422+00:00"
   },
   "dice.fm/event/yy2qlx": {
     "min": 27.55,
     "max": 27.55,
     "from_price": false,
     "includes_fees": true,
-    "source_url": "https://dice.fm/event/yy2qlx?_branch_match_id=1657477850763473057&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9KM0kzSDNOsUw1MAYAwixhWSEAAAA%3D",
+    "source_url": "https://dice.fm/event/yy2qlx?_branch_match_id=1661608626520396538&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1U9KM0kzSDNOsUw1MAYAwixhWSEAAAA%3D",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:41.166403+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:55.048662+00:00"
   },
   "agzl.app.link/lt1idpb2s8b": {
     "min": 27.55,
     "max": 27.55,
     "from_price": false,
     "includes_fees": true,
-    "source_url": "https://agzl.app.link/lt1idpb2s8b?_p=c61c29c39d067af1e31b90fceab3",
+    "source_url": "https://agzl.app.link/lt1idpb2s8b?_p=c30a33c0860361f7fc1e8f",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:41.199002+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:55.071100+00:00"
   },
   "link.dice.fm/bf4f0f3d9e03": {
     "min": 27.55,
@@ -9951,8 +9950,8 @@
     "source_url": "https://link.dice.fm/bf4f0f3d9e03",
     "source": "Structured event data",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-04",
-    "observed_at": "2026-12-04T19:15:41.220896+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:55.087252+00:00"
   },
   "dice.fm/event/pgyya8-feller-orches-limita-willcall-14th-dec-static-age-records-asheville-tickets": {
     "min": 12.12,
@@ -11025,10 +11024,10 @@
     "max": 35.87,
     "includes_fees": true,
     "source_url": "https://wl.eventim.us/event/son-rompe-pera/713573?afflky=ThirdRoom&nts_trk=27b20b7e-4a12-4fe8-82fa-73e8b50a0f63&utm_source=jambase&affiliateId=18",
-    "source": "Ticket provider advertised price",
+    "source": "Bright Data ticket provider",
     "detail": "Advertised event price",
-    "checked_at": "2026-12-13",
-    "observed_at": "2026-12-13T02:09:14+00:00"
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:58:21.980372+00:00"
   },
   "etix.com/ticket/p/73470797": {
     "min": 19.25,
@@ -11090,5 +11089,183 @@
     "detail": "Advertised event price",
     "checked_at": "2026-12-14",
     "observed_at": "2026-12-14T02:08:26.575550+00:00"
+  },
+  "jambase.com/show/isaac-squared-little-jumbo-20270208": {
+    "min": 0,
+    "max": 0,
+    "source_url": "https://www.jambase.com/show/isaac-squared-little-jumbo-20270208",
+    "source": "JamBase",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:42.688605+00:00"
+  },
+  "dice.fm/event/lq8emr-midnight-maas-a-court-of-forgotten-melody-release-party-11th-jan-eulogy-asheville-tickets": {
+    "min": 14.61,
+    "max": 14.61,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/lq8emr-midnight-maas-a-court-of-forgotten-melody-release-party-11th-jan-eulogy-asheville-tickets?_branch_match_id=1661608604039666883&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9OSzY0ME9KMrdISgEAf8EutyEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:49.384955+00:00"
+  },
+  "dice.fm/event/lq8emr": {
+    "min": 14.61,
+    "max": 14.61,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/lq8emr?_branch_match_id=1661608604039666883&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1S9OSzY0ME9KMrdISgEAf8EutyEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:49.408178+00:00"
+  },
+  "agzl.app.link/PPFoqsT5R8b": {
+    "min": 14.61,
+    "max": 14.61,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/PPFoqsT5R8b?_p=c30a33c0860361f7fc1e8f",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:49.430231+00:00"
+  },
+  "link.dice.fm/sfc107bb78bd": {
+    "min": 14.61,
+    "max": 14.61,
+    "from_price": true,
+    "source_url": "https://link.dice.fm/sfc107bb78bd",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:49.445967+00:00"
+  },
+  "dice.fm/event/8venmv-he-is-legend-22nd-feb-eulogy-asheville-tickets": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/8venmv-he-is-legend-22nd-feb-eulogy-asheville-tickets?_branch_match_id=1661608608493277960&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdLNDVITDQ3tjBJMgUAHq9CfCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:50.441779+00:00"
+  },
+  "dice.fm/event/8venmv": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/8venmv?_branch_match_id=1661608608493277960&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1XdLNDVITDQ3tjBJMgUAHq9CfCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:50.464572+00:00"
+  },
+  "agzl.app.link/j9ynEanxS8b": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/j9ynEanxS8b?_p=c30a33c0860361f7fc1e8f",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:50.486677+00:00"
+  },
+  "link.dice.fm/Fa50aa7384b5": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": true,
+    "source_url": "https://link.dice.fm/Fa50aa7384b5",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:50.502369+00:00"
+  },
+  "dice.fm/event/78d2kp-gwenifer-raymond-w-beefheart-mcquinn-9th-mar-eulogy-asheville-tickets": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/78d2kp-gwenifer-raymond-w-beefheart-mcquinn-9th-mar-eulogy-asheville-tickets?_branch_match_id=1661608616961539181&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c81s0g1SjExM7cwswQA04yiyCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:52.852030+00:00"
+  },
+  "dice.fm/event/78d2kp": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://dice.fm/event/78d2kp?_branch_match_id=1661608616961539181&utm_medium=partners_api&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c81s0g1SjExM7cwswQA04yiyCEAAAA%3D",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:52.874772+00:00"
+  },
+  "agzl.app.link/lT42amNhL8b": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": false,
+    "includes_fees": true,
+    "source_url": "https://agzl.app.link/lT42amNhL8b?_p=c30a33c0860361f7fc1e8f",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:52.897058+00:00"
+  },
+  "link.dice.fm/m68e2d467869": {
+    "min": 25.63,
+    "max": 25.63,
+    "from_price": true,
+    "source_url": "https://link.dice.fm/m68e2d467869",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:49:52.913113+00:00"
+  },
+  "wl.eventim.us/event/bella-rayne-band/714354": {
+    "min": 24.42,
+    "max": 24.42,
+    "includes_fees": true,
+    "source_url": "https://wl.eventim.us/event/bella-rayne-band/714354?afflky=ThirdRoom&nts_trk=835aa106-8671-4515-9de5-ae46c5830a49&utm_source=jambase&affiliateId=18",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:51:25.983707+00:00"
+  },
+  "wl.seetickets.us/event/bella-rayne-band/714354": {
+    "min": 24.42,
+    "max": 24.42,
+    "includes_fees": true,
+    "source_url": "https://wl.seetickets.us/event/bella-rayne-band/714354?afflky=ThirdRoom&nts_trk=835aa106-8671-4515-9de5-ae46c5830a49&utm_source=jambase&affiliateId=18",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:51:25.998120+00:00"
+  },
+  "prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzE0MzU0OjE4/clickthru": {
+    "min": 24.42,
+    "max": 24.42,
+    "includes_fees": true,
+    "source_url": "https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/YWZmOlNUVVMtNzE0MzU0OjE4/clickthru?utm_source=jambase",
+    "source": "Structured event data",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:51:26.012394+00:00"
+  },
+  "etix.com/ticket/p/35316156": {
+    "min": 0.0,
+    "max": 62.08,
+    "includes_fees": true,
+    "source_url": "https://www.etix.com/ticket/p/35316156/chords-for-callum-2027-a-rainbow-of-hope-asheville-the-orange-peel?cobrand=1161&partner_id=100",
+    "source": "Bright Data ticket provider",
+    "detail": "Advertised event price",
+    "checked_at": "2026-12-16",
+    "observed_at": "2026-12-16T04:55:01.851141+00:00"
   }
 }
