@@ -1,9 +1,9 @@
 {
-  "refreshed_at": "2026-12-16T20:03:14+00:00",
+  "refreshed_at": "2026-12-17T16:47:28+00:00",
   "pipeline_completed": true,
   "enrichment_completed": true,
   "collection_usable": true,
-  "source_records": 724,
+  "source_records": 721,
   "warnings": [
     "SongkickPublic: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/86726-us-mills-river",
     "SongkickOrange: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/289-orange-peel/calendar",
@@ -11,12 +11,20 @@
     "SongkickAMH: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/107138-asheville-music-hall/calendar",
     "SongkickEulogy: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/4519500-eulogy/calendar",
     "Sierra admission labels unavailable; existing prices retained.",
-    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" title=\"Golden Folk Sessions\" data-cya11y-org-font-size=\"16\" href=\"https://www.thegreyeagle.com/event/golden-folk-sessions-23/grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
+    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" data-cya11y-org-font-size=\"16\" title=\"THE MOTH Presents: Asheville StorySLAM \u2013 \u201cANYTHING GOES\u201d\" href=\"https://www.thegreyeagle.com/event/the-moth-presents-asheville-storyslam-anything-goes/grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
     "Third Room ticket links unavailable; saved destinations retained.",
     "Spotify concert feed not enabled: separate CheckLeaked provider key missing."
   ],
-  "duplicates_consolidated": [],
-  "run_id": "b28347c9-19ef-42b5-8ce5-5843b28fdc7a",
+  "duplicates_consolidated": [
+    {
+      "keep": 30038,
+      "removed": 30126,
+      "title": "Cursive - Happy Hollow 20th Anniversary",
+      "date": "2027-05-02",
+      "reason": "reversible duplicate alias"
+    }
+  ],
+  "run_id": "5e5aae99-0752-4689-983b-0449d54d9142",
   "show_validation_issues": [
     {
       "show_id": 28265,
@@ -119,30 +127,30 @@
       ]
     }
   ],
-  "new_shows_for_enrichment": 21,
+  "new_shows_for_enrichment": 4,
   "venue_icon_requests": 0,
   "matching_attempted": 25,
-  "matching_matched": 14,
-  "matching_ambiguous": 8,
-  "matching_blocked": 3,
+  "matching_matched": 4,
+  "matching_ambiguous": 13,
+  "matching_blocked": 8,
   "matching_pending": 0,
-  "source_candidates_found": 4,
+  "source_candidates_found": 5,
   "page_requests": 40,
-  "artist_page_cache_hits": 33,
+  "artist_page_cache_hits": 61,
   "attempted": 40,
-  "metrics_saved": 39,
-  "history_requests": 14,
+  "metrics_saved": 40,
+  "history_requests": 4,
   "history_queued": 0,
   "history_provider_status": "available",
   "history_stop_reason": null,
-  "price_page_requests": 21,
-  "price_pages_checked": 10,
-  "price_pages_priced": 4,
+  "price_page_requests": 12,
+  "price_pages_checked": 15,
+  "price_pages_priced": 0,
   "price_providers_blocked": [
     "etix.com",
     "tixr.com"
   ],
-  "price_page_cache_hits": 4,
+  "price_page_cache_hits": 6,
   "ticketmaster_price_events_checked": 3,
   "ticketmaster_prices_saved": 0,
   "ticketmaster_price_failures": 3,
@@ -152,22 +160,24 @@
     "WebSocketBadStatusException HTTP 403"
   ],
   "brightdata_requests": 10,
-  "brightdata_prices_saved": 1,
-  "brightdata_failed": 9,
-  "rendered_price_pages": 4,
+  "brightdata_prices_saved": 0,
+  "brightdata_failed": 10,
+  "rendered_price_pages": 5,
   "rendered_prices_saved": 0,
   "rendered_providers_refused": [
-    "etix.com",
+    "ticketmaster.com",
     "tixr.com"
   ],
-  "rendered_providers_navigation_failed": [],
+  "rendered_providers_navigation_failed": [
+    "etix.com"
+  ],
   "metadata_outcomes": {
-    "complete": 2560,
-    "unavailable": 331,
-    "unresolved": 106,
-    "waiting_for_identity": 342,
-    "blocked": 53,
+    "unresolved": 99,
+    "waiting_for_identity": 345,
+    "unavailable": 332,
+    "complete": 2556,
+    "blocked": 65,
     "pending": 4
   },
-  "operations_alert": "unchanged_or_throttled"
+  "operations_alert": "sent_to_owner"
 }
