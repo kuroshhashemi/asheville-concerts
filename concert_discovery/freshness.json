@@ -1,21 +1,30 @@
 {
-  "refreshed_at": "2026-12-22T17:46:00+00:00",
+  "refreshed_at": "2026-12-23T17:35:04+00:00",
   "pipeline_completed": true,
   "enrichment_completed": true,
   "collection_usable": true,
-  "source_records": 719,
+  "source_records": 715,
   "warnings": [
+    "SongkickPublic: 406 Client Error: Not Acceptable for url: https://www.songkick.com/metro-areas/86726-us-mills-river",
     "SongkickOrange: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/289-orange-peel/calendar",
     "SongkickGrey: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/39035-grey-eagle/calendar",
     "SongkickAMH: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/107138-asheville-music-hall/calendar",
     "SongkickEulogy: 406 Client Error: Not Acceptable for url: https://www.songkick.com/venues/4519500-eulogy/calendar",
     "Sierra admission labels unavailable; existing prices retained.",
-    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" data-cya11y-org-font-size=\"16\" title=\"Traditional Irish Music Session Holiday Edition w/ Cailen Campbell\" href=\"https://www.thegreyeagle.com/event/traditional-irish-music-session-holiday-edition-w-cailen-campbell/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
+    "GreyEagleOfficial browser calendar unavailable: Locator.wait_for: Timeout 20000ms exceeded.\nCall log:\n  - waiting for locator(\"#eventTitle\").first to be visible\n    43 \u00d7 locator resolved to hidden <a class=\"url\" rel=\"bookmark\" id=\"eventTitle\" data-cya11y-org-font-size=\"16\" title=\"Candler Rice ~ Debut EP Release Show\" href=\"https://www.thegreyeagle.com/event/candler-rice-debut-ep-release-show/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/\">\u2026</a>\n",
     "Third Room ticket links unavailable; saved destinations retained.",
     "Spotify concert feed not enabled: separate CheckLeaked provider key missing."
   ],
-  "duplicates_consolidated": [],
-  "run_id": "f4073663-3815-41cc-b1b2-4ca173bd138f",
+  "duplicates_consolidated": [
+    {
+      "keep": 48705,
+      "removed": 47949,
+      "title": "Samantha Fish w/ JD Simo",
+      "date": "2027-03-04",
+      "reason": "reversible duplicate alias"
+    }
+  ],
+  "run_id": "a935f1be-a383-4fd3-8ab6-05359b09bd2f",
   "show_validation_issues": [
     {
       "show_id": 28265,
@@ -118,29 +127,29 @@
       ]
     }
   ],
-  "new_shows_for_enrichment": 6,
+  "new_shows_for_enrichment": 1,
   "venue_icon_requests": 0,
   "matching_attempted": 25,
-  "matching_matched": 1,
+  "matching_matched": 0,
   "matching_ambiguous": 16,
-  "matching_blocked": 8,
+  "matching_blocked": 9,
   "matching_pending": 0,
   "source_candidates_found": 2,
   "page_requests": 40,
-  "artist_page_cache_hits": 19,
+  "artist_page_cache_hits": 25,
   "attempted": 40,
   "metrics_saved": 40,
-  "history_requests": 1,
+  "history_requests": 0,
   "history_queued": 0,
-  "history_provider_status": "available",
+  "history_provider_status": "not_checked",
   "history_stop_reason": null,
   "price_page_requests": 12,
-  "price_pages_checked": 8,
-  "price_pages_priced": 2,
+  "price_pages_checked": 7,
+  "price_pages_priced": 0,
   "price_providers_blocked": [
     "etix.com"
   ],
-  "price_page_cache_hits": 2,
+  "price_page_cache_hits": 1,
   "ticketmaster_price_events_checked": 3,
   "ticketmaster_prices_saved": 0,
   "ticketmaster_price_failures": 3,
@@ -150,8 +159,8 @@
     "WebSocketBadStatusException HTTP 403"
   ],
   "brightdata_requests": 10,
-  "brightdata_prices_saved": 5,
-  "brightdata_failed": 5,
+  "brightdata_prices_saved": 9,
+  "brightdata_failed": 1,
   "rendered_price_pages": 2,
   "rendered_prices_saved": 0,
   "rendered_providers_refused": [
@@ -160,12 +169,12 @@
   ],
   "rendered_providers_navigation_failed": [],
   "metadata_outcomes": {
-    "unresolved": 85,
-    "waiting_for_identity": 348,
-    "unavailable": 335,
-    "complete": 2558,
+    "unresolved": 83,
+    "waiting_for_identity": 342,
+    "unavailable": 331,
+    "complete": 2550,
     "blocked": 57,
     "pending": 3
   },
-  "operations_alert": "unchanged_or_throttled"
+  "operations_alert": "sent_to_owner"
 }
